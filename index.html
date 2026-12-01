@@ -109,14 +109,7 @@
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <!-- ========== AVISO DE EVENTOS (quitar después del 28/11/2026) ========== -->
-  <aside class="aviso-eventos" aria-label="Próximo evento">
-    <a href="/anuncios/masterclass-de-oratoria/">
-      <span class="aviso-eventos__largo"><strong>Próximo evento:</strong> Masterclass de oratoria y tartamudez, sábado 28 de noviembre.</span>
-      <span class="aviso-eventos__corto"><strong>Masterclass de oratoria</strong>, sábado 28 de noviembre</span>
-      <span class="aviso-eventos__ir">Ver detalles <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
-  </aside>
+  <!-- ========== AVISO DE EVENTOS: sin eventos próximos desde el 01/12/2026. Para volver a usarlo, ver el commit "Masterclass de oratoria ya se realizó". ========== -->
 
   <!-- ========== HEADER ========== -->
   <header class="header" id="header">
@@ -328,17 +321,7 @@
     </div>
   </footer>
 
-  <!-- Tarjeta flotante de eventos (quitar después del 28/11/2026; sin ella el script de abajo no hace nada). -->
-  <aside class="eventos-flotante" id="eventos-flotante" aria-label="Próximo evento" hidden>
-    <div class="eventos-flotante__cabeza">Próximo evento
-      <button type="button" class="eventos-flotante__cerrar" id="eventos-flotante-cerrar" aria-label="Cerrar aviso de eventos"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
-    </div>
-    <a class="eventos-flotante__item" href="/anuncios/masterclass-de-oratoria/">
-      <img class="retrato" src="/images/anuncios/masterclass-oratoria/tarjeta.jpg" alt="" loading="lazy" />
-      <span><span class="eventos-flotante__fecha">Sábado 28 de noviembre · Presencial</span><span class="eventos-flotante__titulo">Masterclass de oratoria y tartamudez</span></span>
-    </a>
-    <a class="eventos-flotante__todos" href="/anuncios/">Ver todos los anuncios <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-  </aside>
+  <!-- Tarjeta flotante de eventos: sin eventos próximos desde el 01/12/2026 (el script de abajo no hace nada si no está). -->
   <script>
   (function(){
     var caja=document.getElementById('eventos-flotante'); if(!caja) return;
