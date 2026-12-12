@@ -1,16 +1,20 @@
-// Arma la carpeta que se publica en hablalibre-juego.netlify.app, el sitio propio del
-// juego de mesa de Habla Libre. Copia el juego de /juego/ y le indica que traiga las
-// cartas, los textos y el logo de escuelaconconfianza.com (donde los guarda el editor).
+// Arma la carpeta que se publica en hablalibre-juego.pages.dev, el sitio propio del juego
+// de mesa de Habla Libre (proyecto "hablalibre-juego" de Cloudflare Pages, subido con
+// wrangler, sin conexión a Git). Copia el juego de /juego/ y le indica que traiga las
+// cartas, los textos y el logo de escuelaconconfianza.com, donde los guarda el editor.
 //
-// Uso:  node scripts/juego-netlify.mjs <carpeta-de-salida>
-// Solo hay que volver a publicar en Netlify si cambian juego.js, juego.css, index.html
-// o las imágenes. Los cambios de cartas y textos del editor se ven solos.
+// Uso:
+//   node scripts/juego-sitio.mjs <carpeta-de-salida>
+//   npx wrangler pages deploy <carpeta-de-salida> --project-name hablalibre-juego --branch main
+//
+// Solo hay que volver a publicar si cambian juego/juego.js, juego/juego.css,
+// juego/index.html o las imágenes. Los cambios de cartas y textos del editor se ven solos.
 import { mkdirSync, readFileSync, writeFileSync, copyFileSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), "..");
-const SITIO = "https://hablalibre-juego.netlify.app";
+const SITIO = process.env.JUEGO_SITIO || "https://hablalibre-juego.pages.dev";
 const ORIGEN = "https://escuelaconconfianza.com";
 const salida = process.argv[2];
 if (!salida) {
@@ -39,17 +43,15 @@ for (const archivo of ["juego/juego.js", "juego/juego.css", "images/juego/icono.
 }
 
 writeFileSync(
-  join(salida, "netlify.toml"),
-  `# Sitio del juego de mesa de Habla Libre. Se arma con scripts/juego-netlify.mjs
+  join(salida, "_headers"),
+  `# Sitio del juego de mesa de Habla Libre. Se arma con scripts/juego-sitio.mjs
 # del repositorio escuela-con-confianza-web; no se edita aquí.
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-[[headers]]
-  for = "/index.html"
-  [headers.values]
-    Cache-Control = "public, max-age=0, must-revalidate"
+/*
+  X-Robots-Tag: noindex
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/juego/*
+  Cache-Control: public, max-age=300
 `
 );
 console.log("Listo:", salida);

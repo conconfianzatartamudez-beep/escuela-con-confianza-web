@@ -6,9 +6,9 @@
 (function () {
   "use strict";
 
-  // El juego se publica en hablalibre-juego.netlify.app, pero las cartas, los textos y
+  // El juego se publica en hablalibre-juego.pages.dev, pero las cartas, los textos y
   // el logo siguen en la web de la Escuela, donde los guarda el editor. JUEGO_ORIGEN
-  // (definido en el index.html de Netlify) dice de dónde traerlos.
+  // (definido en el index.html de Cloudflare Pages) dice de dónde traerlos.
   const ORIGEN = String(window.JUEGO_ORIGEN || "").replace(/\/$/, "");
   const URL_CONTENIDO = ORIGEN + "/data/juego/verdad-o-reto.json";
   const CLAVE_CONTENIDO = "juego-hl-contenido";

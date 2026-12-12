@@ -24,7 +24,7 @@
 /masterclass/ /anuncios/masterclass-de-oratoria/ 200
 
 # Juego de mesa de Habla Libre (verdad o reto). Desde el 12/12/2026 se comparte con su propia
-# dirección, hablalibre-juego.netlify.app, porque es una actividad de Habla Libre y no de la Escuela.
+# dirección, hablalibre-juego.pages.dev, porque es una actividad de Habla Libre y no de la Escuela.
 # Estas reglas solo atienden a quien tenga guardado el enlace anterior. El editor sigue en /juego/editar/.
-/juego https://hablalibre-juego.netlify.app/ 302
-/juego/ https://hablalibre-juego.netlify.app/ 302
+/juego https://hablalibre-juego.pages.dev/ 302
+/juego/ https://hablalibre-juego.pages.dev/ 302
