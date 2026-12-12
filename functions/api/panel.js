@@ -24,10 +24,11 @@ const ARCHIVOS = {
   videos: "data/recursos/videos.json",
   guias: "data/recursos/guias.json",
   articulos: "data/recursos/articulos.json",
+  juego: "data/juego/verdad-o-reto.json", // juego de mesa de /juego/ (lo edita /juego/editar/)
 };
 
 // Carpetas donde el panel puede subir archivos, y extensiones permitidas.
-const CARPETAS_SUBIDA = ["images/recursos/", "recursos-didacticos/descargas/"];
+const CARPETAS_SUBIDA = ["images/recursos/", "recursos-didacticos/descargas/", "images/juego/"];
 const EXTENSIONES_SUBIDA = [".jpg", ".jpeg", ".png", ".webp", ".pdf", ".zip"];
 const TAMANO_MAXIMO_BASE64 = 20 * 1024 * 1024; // ~15 MB reales
 
@@ -216,8 +217,12 @@ export async function onRequestPut({ request, env }) {
   const ruta = ARCHIVOS[tipo];
   if (!ruta) return error(400, "Tipo de contenido no reconocido.");
 
-  // El JSON debe traer la lista esperada (videos/guias/articulos).
-  if (!datos || !Array.isArray(datos[tipo])) {
+  if (tipo === "juego") {
+    // El juego guarda un objeto con textos y mazos de cartas, no una lista.
+    const problema = revisarJuego(datos);
+    if (problema) return error(400, problema);
+  } else if (!datos || !Array.isArray(datos[tipo])) {
+    // El JSON debe traer la lista esperada (videos/guias/articulos).
     return error(400, `Los datos deben incluir la lista "${tipo}".`);
   }
 
@@ -245,6 +250,21 @@ export async function onRequestPut({ request, env }) {
   } catch (e) {
     return error(502, e.message || "No se pudo publicar el cambio.");
   }
+}
+
+// Revisa que el contenido del juego tenga la forma que espera /juego/juego.js.
+// Devuelve el problema encontrado, o "" si todo está bien.
+function revisarJuego(datos) {
+  if (!datos || typeof datos !== "object") return "Faltan los datos del juego.";
+  if (!datos.textos || typeof datos.textos !== "object") return "Faltan los textos del juego.";
+  if (!datos.mazos || typeof datos.mazos !== "object") return "Faltan los mazos de cartas.";
+  for (const [id, mazo] of Object.entries(datos.mazos)) {
+    if (!mazo || !Array.isArray(mazo.cartas) || !Array.isArray(mazo.categorias)) {
+      return `El mazo "${id}" no tiene cartas o tipos de carta.`;
+    }
+  }
+  if (JSON.stringify(datos).length > 500 * 1024) return "El contenido del juego es demasiado grande.";
+  return "";
 }
 
 // Rehace sitemap.xml y los listados de lecturas a partir de la lista de artículos.

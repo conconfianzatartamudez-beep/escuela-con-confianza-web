@@ -120,3 +120,20 @@ aparezca en el sitemap.
   a los buscadores normales. Es intencional: Google sí indexa, las IA no entrenan.
 - **Tras publicar cambios grandes de SEO**, conviene reenviar el sitemap en Google Search
   Console para que Google vuelva a rastrear.
+
+## Juego de mesa de Habla Libre (`/juego/`)
+
+Juego para el celular, pensado para las reuniones de Habla Libre: una persona por mesa
+abre `escuelaconconfianza.com/juego`, escribe los nombres y la ruleta va eligiendo a quién
+le toca. Tiene tres juegos: verdad o reto, ¿quién es más probable? y tema relámpago.
+
+- **Cartas y textos:** `data/juego/verdad-o-reto.json`. Se editan desde
+  `escuelaconconfianza.com/juego/editar/` con la misma contraseña del panel (usa
+  `functions/api/panel.js` con `tipo=juego`). Ahí también se sube el logo (queda en
+  `images/juego/`) y se cambian los colores.
+- **La mesa se guarda en el celular** (`localStorage`): nombres, filtros y cartas ya usadas.
+  También se guarda una copia de las cartas, así que si se cae el internet del local el juego
+  sigue funcionando.
+- La página lleva `noindex`: no aparece en Google ni en el sitemap.
+- Si se editan `juego/juego.js`, `juego/juego.css` o los archivos de `juego/editar/`, hay que
+  subir su `?v=` en el HTML correspondiente.

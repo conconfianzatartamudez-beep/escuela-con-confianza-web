@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editor del juego · Habla Libre</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/juego/icono.png?v=20261212" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" />
+  <link rel="stylesheet" href="/juego/editar/editar.css?v=20261212" />
+</head>
+<body>
+
+  <!-- Entrada -->
+  <main class="entrada" id="vista-entrada">
+    <h1 class="entrada__titulo">Editor del juego</h1>
+    <p>Aquí se cambian las cartas, los textos, el logo y los colores del juego de mesa. Usa la misma contraseña del panel de la web.</p>
+    <form id="f-entrada" class="entrada__form">
+      <label class="campo">
+        <span class="campo__etiqueta">Contraseña</span>
+        <input class="campo__entrada" id="campo-clave" type="password" autocomplete="current-password" />
+      </label>
+      <button class="boton boton--principal" id="boton-entrar" type="submit">Entrar</button>
+      <p class="error" id="error-entrada" role="alert"></p>
+    </form>
+  </main>
+
+  <!-- Editor -->
+  <div class="editor" id="vista-editor" hidden>
+    <header class="cabecera">
+      <h1 class="cabecera__titulo">Editor del juego</h1>
+      <div class="cabecera__acciones">
+        <a class="boton boton--borde" href="/juego/" target="_blank" rel="noopener">Abrir el juego</a>
+        <button class="boton boton--texto" type="button" id="b-salir">Salir</button>
+      </div>
+    </header>
+
+    <nav class="pestanas" role="tablist" aria-label="Secciones del editor" id="pestanas">
+      <button role="tab" type="button" data-panel="verdades">Verdades</button>
+      <button role="tab" type="button" data-panel="retos">Retos</button>
+      <button role="tab" type="button" data-panel="probable">¿Quién es más probable?</button>
+      <button role="tab" type="button" data-panel="temas">Temas relámpago</button>
+      <button role="tab" type="button" data-panel="textos">Textos de las pantallas</button>
+      <button role="tab" type="button" data-panel="apariencia">Logo y colores</button>
+      <button role="tab" type="button" data-panel="respaldo">Copia de respaldo</button>
+    </nav>
+
+    <main class="contenido" id="contenido"></main>
+
+    <div class="barra-publicar" id="barra-publicar" hidden>
+      <p class="barra-publicar__texto" id="texto-cambios">Tienes cambios sin publicar.</p>
+      <div class="barra-publicar__botones">
+        <button class="boton boton--texto" type="button" id="b-descartar">Descartar cambios</button>
+        <button class="boton boton--principal" type="button" id="b-publicar">Publicar cambios</button>
+      </div>
+    </div>
+
+    <div class="aviso-flotante" id="aviso" role="status" hidden>
+      <span id="aviso-texto"></span>
+      <button class="boton boton--texto" type="button" id="aviso-deshacer" hidden>Deshacer</button>
+    </div>
+  </div>
+
+  <script src="/juego/editar/editar.js?v=20261212"></script>
+</body>
+</html>

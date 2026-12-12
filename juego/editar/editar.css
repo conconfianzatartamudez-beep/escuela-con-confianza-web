@@ -1,0 +1,507 @@
+/* Editor del juego de mesa (/juego/editar/). */
+
+:root {
+  --tinta: #1d2150;
+  --tinta-suave: #575b82;
+  --borde: #d9dbea;
+  --fondo: #f4f5fb;
+  --blanco: #ffffff;
+  --principal: #1d2150;
+  --verdad: #ffc845;
+  --reto: #ff5d73;
+  --probable: #3dd6c3;
+  --tema: #a594ff;
+  --error: #b3261e;
+  --ok: #17694f;
+  --letra-titulo: "Bricolage Grotesque", "Atkinson Hyperlegible", system-ui, sans-serif;
+  --letra-texto: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: var(--letra-texto);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid #6b5cff;
+  outline-offset: 2px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--letra-titulo);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+/* ---------- Botones y campos ---------- */
+
+.boton {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 2.6rem;
+  padding: 0.5rem 1.1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--blanco);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.boton:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.boton--principal {
+  background: var(--principal);
+  color: var(--blanco);
+}
+
+.boton--borde {
+  box-shadow: inset 0 0 0 2px var(--borde);
+}
+
+.boton--texto {
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.boton--peligro {
+  color: var(--error);
+}
+
+.boton--chico {
+  min-height: 2.2rem;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.92rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.campo__etiqueta {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.campo__ayuda {
+  color: var(--tinta-suave);
+  font-size: 0.88rem;
+}
+
+.campo__entrada {
+  width: 100%;
+  min-height: 2.6rem;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--borde);
+  border-radius: 10px;
+  background: var(--blanco);
+}
+
+textarea.campo__entrada {
+  resize: vertical;
+  line-height: 1.4;
+}
+
+.campo__entrada:focus {
+  outline: none;
+  border-color: #6b5cff;
+}
+
+.error {
+  color: var(--error);
+  min-height: 1.4em;
+  margin: 0;
+}
+
+/* ---------- Entrada ---------- */
+
+.entrada {
+  max-width: 26rem;
+  margin: 12vh auto 0;
+  padding: 0 1.25rem;
+}
+
+.entrada__titulo {
+  font-size: 2.3rem;
+  margin: 0 0 0.5rem;
+}
+
+.entrada__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+/* ---------- Estructura ---------- */
+
+.editor {
+  max-width: 58rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 8rem;
+}
+
+.cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.cabecera__titulo {
+  margin: 0;
+  font-size: 1.9rem;
+}
+
+.cabecera__acciones {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.pestanas {
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+  margin: 1.25rem -1.25rem 0;
+  padding: 0 1.25rem 0.5rem;
+  scrollbar-width: thin;
+}
+
+.pestanas button {
+  appearance: none;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  min-height: 2.6rem;
+  background: var(--blanco);
+  box-shadow: inset 0 0 0 2px var(--borde);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pestanas button[aria-selected="true"] {
+  background: var(--principal);
+  color: var(--blanco);
+  box-shadow: none;
+}
+
+.contenido {
+  margin-top: 1rem;
+}
+
+.seccion {
+  background: var(--blanco);
+  border-radius: 18px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.seccion__titulo {
+  margin: 0 0 0.3rem;
+  font-size: 1.45rem;
+}
+
+.seccion__ayuda {
+  margin: 0 0 1rem;
+  color: var(--tinta-suave);
+  max-width: 65ch;
+}
+
+/* ---------- Tipos de carta ---------- */
+
+.categorias {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.categoria {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.marcar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.marcar input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--principal);
+}
+
+/* ---------- Cartas ---------- */
+
+.herramientas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: flex-end;
+  margin-bottom: 1rem;
+}
+
+.herramientas .campo {
+  flex: 1 1 12rem;
+}
+
+.conteo {
+  margin: 0 0 0.75rem;
+  color: var(--tinta-suave);
+  font-size: 0.92rem;
+}
+
+.cartas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.carta-editable {
+  border: 2px solid var(--borde);
+  border-left: 8px solid var(--color-mazo, var(--verdad));
+  border-radius: 14px;
+  padding: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.carta-editable--oculta {
+  background: #f1f1f5;
+  border-left-color: #c3c5d6;
+}
+
+.carta-editable--oculta textarea {
+  color: var(--tinta-suave);
+}
+
+.carta-editable--nueva {
+  border-color: #6b5cff;
+}
+
+.carta-editable__fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  align-items: center;
+}
+
+.carta-editable__fila select {
+  width: auto;
+  min-width: 11rem;
+}
+
+.carta-editable__segundos {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+}
+
+.carta-editable__segundos input {
+  width: 5.5rem;
+}
+
+.carta-editable__fila .boton--peligro {
+  margin-left: auto;
+}
+
+.vacio {
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--tinta-suave);
+}
+
+/* ---------- Textos ---------- */
+
+.lista-textos {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.acuerdo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+  align-items: start;
+}
+
+/* ---------- Apariencia ---------- */
+
+.logo-vista {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 7rem;
+  padding: 1rem;
+  border-radius: 14px;
+  background: var(--fondo-juego, #1d2150);
+  margin-bottom: 0.8rem;
+}
+
+.logo-vista img {
+  max-height: 5rem;
+  max-width: 100%;
+}
+
+.logo-vista span {
+  color: #fff;
+  font-family: var(--letra-titulo);
+  font-weight: 700;
+}
+
+.fila-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.colores {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 0.9rem;
+}
+
+.color {
+  display: grid;
+  grid-template-columns: 3.2rem 1fr;
+  gap: 0.2rem 0.75rem;
+  align-items: center;
+}
+
+.color input[type="color"] {
+  grid-row: span 2;
+  width: 3.2rem;
+  height: 3.2rem;
+  padding: 0;
+  border: 2px solid var(--borde);
+  border-radius: 12px;
+  background: none;
+  cursor: pointer;
+}
+
+/* ---------- Barra para publicar ---------- */
+
+.barra-publicar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+  padding: 0.85rem 1.25rem max(0.85rem, env(safe-area-inset-bottom));
+  background: var(--tinta);
+  color: #fff;
+  box-shadow: 0 -8px 30px rgba(29, 33, 80, 0.25);
+}
+
+.barra-publicar__texto {
+  margin: 0;
+  font-weight: 700;
+}
+
+.barra-publicar__botones {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.barra-publicar .boton--principal {
+  background: var(--verdad);
+  color: var(--tinta);
+}
+
+.barra-publicar .boton--texto {
+  color: #fff;
+}
+
+.aviso-flotante {
+  position: fixed;
+  left: 50%;
+  bottom: 5.5rem;
+  z-index: 11;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: calc(100% - 2rem);
+  padding: 0.6rem 0.6rem 0.6rem 1.1rem;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(29, 33, 80, 0.25);
+  font-weight: 700;
+}
+
+.aviso-flotante--ok {
+  color: var(--ok);
+}
+
+.aviso-flotante--error {
+  color: var(--error);
+}
+
+@media (max-width: 34rem) {
+  .categoria {
+    grid-template-columns: 1fr auto;
+  }
+
+  .categoria .marcar {
+    grid-column: 1;
+  }
+
+  .carta-editable__fila select {
+    min-width: 0;
+    flex: 1;
+  }
+}
