@@ -815,6 +815,17 @@
   /* ================= Arranque ================= */
 
   $("#f-entrada").addEventListener("submit", entrar);
+  $("#b-ver-clave").addEventListener("click", () => {
+    const campo = $("#campo-clave");
+    const ojo = $("#b-ver-clave");
+    const mostrar = campo.type === "password";
+    campo.type = mostrar ? "text" : "password";
+    ojo.setAttribute("aria-pressed", String(mostrar));
+    ojo.setAttribute("aria-label", mostrar ? "Ocultar la contraseña" : "Mostrar la contraseña");
+    ojo.querySelector(".ojo-abierto").hidden = mostrar;
+    ojo.querySelector(".ojo-cerrado").hidden = !mostrar;
+    campo.focus();
+  });
   $("#b-publicar").addEventListener("click", publicar);
   $("#b-descartar").addEventListener("click", descartar);
   $("#aviso-deshacer").addEventListener("click", () => {
