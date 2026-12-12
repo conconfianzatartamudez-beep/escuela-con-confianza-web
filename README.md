@@ -124,8 +124,17 @@ aparezca en el sitemap.
 ## Juego de mesa de Habla Libre (`/juego/`)
 
 Juego para el celular, pensado para las reuniones de Habla Libre: una persona por mesa
-abre `escuelaconconfianza.com/juego`, escribe los nombres y la ruleta va eligiendo a quién
+abre `hablalibre-juego.pages.dev`, escribe los nombres y la ruleta va eligiendo a quién
 le toca. Tiene tres juegos: verdad o reto, ¿quién es más probable? y tema relámpago.
+
+Es una actividad de Habla Libre, no de la Escuela, por eso se comparte con su propia
+dirección. Ese sitio es el proyecto `hablalibre-juego` de Cloudflare Pages, subido con
+wrangler (no está conectado a Git). Se arma con `node scripts/juego-sitio.mjs <carpeta>`
+y se publica con `npx wrangler pages deploy <carpeta> --project-name hablalibre-juego --branch main`.
+Solo hace falta volver a publicarlo si cambia el código del juego (`juego/index.html`,
+`juego/juego.js`, `juego/juego.css` o sus imágenes); las cartas y los textos los lee de
+esta web en cada visita. `/juego` de esta web redirige allí (ver `_redirects`) y
+`_headers` permite que ese sitio lea `data/juego/`.
 
 - **Cartas y textos:** `data/juego/verdad-o-reto.json`. Se editan desde
   `escuelaconconfianza.com/juego/editar/` con la misma contraseña del panel (usa
@@ -135,5 +144,7 @@ le toca. Tiene tres juegos: verdad o reto, ¿quién es más probable? y tema rel
   También se guarda una copia de las cartas, así que si se cae el internet del local el juego
   sigue funcionando.
 - La página lleva `noindex`: no aparece en Google ni en el sitemap.
+- La copia de `/juego/` que queda en esta web sigue funcionando, pero el enlace que se
+  comparte es el de Cloudflare Pages.
 - Si se editan `juego/juego.js`, `juego/juego.css` o los archivos de `juego/editar/`, hay que
   subir su `?v=` en el HTML correspondiente.
