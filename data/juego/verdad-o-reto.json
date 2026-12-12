@@ -1,0 +1,1199 @@
+{
+  "version": 1,
+  "apariencia": {
+    "logo": "",
+    "colorFondo": "#1d2150",
+    "colorVerdad": "#ffc845",
+    "colorReto": "#ff5d73",
+    "colorProbable": "#3dd6c3",
+    "colorTema": "#a594ff"
+  },
+  "ajustes": {
+    "segundosTema": 30
+  },
+  "textos": {
+    "organiza": "Habla Libre",
+    "titulo": "Verdad o reto",
+    "descripcion": "Juegos para las mesas de la reunión. Una persona por mesa abre esta página, escribe los nombres y va pasando el celular.",
+    "botonEmpezar": "Empezar en mi mesa",
+    "tituloNombres": "Nombres de la mesa",
+    "ayudaNombres": "Escribe el nombre de cada persona que juega en tu mesa y toca Añadir. Pueden ser de 3 a 10 personas, o más.",
+    "tituloAcuerdos": "Acuerdos de la mesa",
+    "ayudaAcuerdos": "Léanlos en voz alta antes de empezar.",
+    "acuerdos": [
+      "Esperamos a quien está hablando. Nadie completa las palabras de otra persona.",
+      "Tartamudear está permitido y es bienvenido en todos los retos.",
+      "Cualquiera puede cambiar de carta o pasar su turno sin dar explicaciones.",
+      "Lo que se cuenta en la mesa se queda en la mesa.",
+      "Quien no tartamudea juega igual que todos. Algunos retos le invitan a probar el tartamudeo voluntario."
+    ],
+    "modoVerdadReto": "Verdad o reto",
+    "ayudaVerdadReto": "Giren la ruleta. A quien le toque, elige verdad o reto.",
+    "modoProbable": "¿Quién es más probable?",
+    "ayudaProbable": "Lean la carta en voz alta. A la cuenta de tres, todos señalan a alguien de la mesa. La persona más señalada cuenta por qué cree que la eligieron.",
+    "modoTema": "Tema relámpago",
+    "ayudaTema": "Giren la ruleta. A quien le toque, habla del tema hasta que se acabe el tiempo. Puede tartamudear todo lo que quiera.",
+    "leToca": "Le toca a {nombre}",
+    "ayudaEleccion": "{nombre}, ¿qué eliges?",
+    "ayudaTurnoTema": "{nombre}, cuando quieras, miren el tema y empiecen el tiempo.",
+    "botonVerdad": "Verdad",
+    "botonReto": "Reto",
+    "botonPaso": "Paso esta vez",
+    "tituloPreguntaMesa": "La mesa pregunta",
+    "textoPreguntaMesa": "Cualquiera de la mesa puede hacerle una pregunta a {nombre}. Si nadie se anima, saquen una carta.",
+    "pie": "Organiza Habla Libre, asociación peruana de personas con tartamudez."
+  },
+  "mazos": {
+    "verdades": {
+      "nombre": "Verdad",
+      "categorias": [
+        {
+          "id": "tartamudez",
+          "nombre": "Sobre la tartamudez",
+          "activa": true
+        },
+        {
+          "id": "general",
+          "nombre": "Para conocernos",
+          "activa": true
+        },
+        {
+          "id": "atrevida",
+          "nombre": "Un poco atrevida",
+          "activa": true
+        }
+      ],
+      "cartas": [
+        {
+          "id": "v001",
+          "texto": "¿Cuál es la situación más graciosa que te ha pasado por tartamudear?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v002",
+          "texto": "¿Qué palabra o sonido te cuesta más? ¿Tienes algún truco para decirlo?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v003",
+          "texto": "¿Alguna vez cambiaste tu pedido en un restaurante para no decir una palabra? ¿Qué terminaste comiendo?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v004",
+          "texto": "¿A qué edad te diste cuenta de que tartamudeabas? Si no tartamudeas, ¿cuándo conociste a alguien que sí?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v005",
+          "texto": "¿Qué te gustaría que hiciera la gente cuando alguien tartamudea frente a ellos?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v006",
+          "texto": "¿Qué comentario te molesta más cuando tartamudeas? Por ejemplo, que te digan que respires o que hables más lento.",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v007",
+          "texto": "¿Cuándo fue la primera vez que hablaste abiertamente de tu tartamudez con alguien?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v008",
+          "texto": "¿Hay alguna llamada que sigues postergando? ¿A quién y por qué?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v009",
+          "texto": "¿Qué harías mañana si la tartamudez dejara de preocuparte por completo?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v010",
+          "texto": "Cuenta un momento en el que tartamudeaste y aun así conseguiste lo que querías.",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v011",
+          "texto": "¿Te cuesta decir tu nombre? ¿Qué haces cuando te lo preguntan?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v012",
+          "texto": "¿Qué le dirías a tu yo de 12 años sobre la forma en que hablas?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v013",
+          "texto": "Si eres pareja, familiar o amigo de alguien que tartamudea, ¿qué has aprendido de esa persona?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v014",
+          "texto": "¿Qué crees que la gente no sabe sobre la tartamudez?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v015",
+          "texto": "¿Alguna vez dijiste que no sabías una respuesta para no tener que hablar? ¿Dónde fue?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v016",
+          "texto": "¿Qué persona famosa que tartamudea admiras?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v017",
+          "texto": "¿Cuál ha sido tu mayor logro hablando en público?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v018",
+          "texto": "¿Cómo le describirías tu tartamudez a alguien que nunca te ha escuchado?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v019",
+          "texto": "¿En qué situación hablas con más soltura? ¿Por qué crees que pasa?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v020",
+          "texto": "¿Qué dejaste de hacer por miedo a tartamudear y hoy sí te animas a hacer?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v021",
+          "texto": "¿Qué sientes cuando alguien termina tus frases por ti?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v022",
+          "texto": "¿Cómo llegaste a Habla Libre y qué te hizo quedarte?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v023",
+          "texto": "¿Usas alguna técnica para hablar? ¿Cuál te funciona mejor?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v024",
+          "texto": "Si tu tartamudez pudiera hablar por sí sola, ¿qué crees que te diría?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v025",
+          "texto": "¿Cuál fue la reacción más bonita que alguien tuvo ante tu tartamudez?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v026",
+          "texto": "¿Qué te da más nervios? ¿Llamar por teléfono, presentarte en un grupo o pedir en un restaurante?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v027",
+          "texto": "¿Alguna vez usaste un sinónimo rarísimo para no decir una palabra? ¿Cuál fue?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v028",
+          "texto": "¿Con qué frase le explicas a alguien que tartamudeas?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v029",
+          "texto": "Si no tartamudeas, ¿qué cambió en ti al conocer a alguien que tartamudea?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v030",
+          "texto": "¿Qué consejo le darías a alguien que recién empieza a hablar de su tartamudez?",
+          "categoria": "tartamudez",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v031",
+          "texto": "¿Cuál es el apodo más raro que te han puesto?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v032",
+          "texto": "¿Qué es lo más vergonzoso que has buscado en internet?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v033",
+          "texto": "¿Qué canción cantas cuando nadie te escucha?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v034",
+          "texto": "¿Cuál es la peor comida que has preparado?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v035",
+          "texto": "Si pudieras cenar con cualquier persona del mundo, viva o no, ¿con quién sería?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v036",
+          "texto": "¿Qué es lo más loco que has hecho por un amigo o una amiga?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v037",
+          "texto": "¿Cuál es tu placer culposo?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v038",
+          "texto": "¿Qué serie o película has visto más de tres veces?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v039",
+          "texto": "¿Qué trabajo nunca harías aunque te pagaran muy bien?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v040",
+          "texto": "¿Cuál fue tu primera impresión de alguien de esta mesa?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v041",
+          "texto": "¿Cuál es el peor regalo que has recibido? ¿Fingiste que te gustó?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v042",
+          "texto": "¿Qué es lo que más te enorgullece de este año?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v043",
+          "texto": "¿A quién de esta mesa llamarías si te quedaras sin plata en otra ciudad?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v044",
+          "texto": "¿Cuál es tu recuerdo favorito del colegio?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v045",
+          "texto": "¿Qué superpoder elegirías y para qué lo usarías primero?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v046",
+          "texto": "¿Cuál es la mentira más grande que le dijiste a tus papás?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v047",
+          "texto": "¿Qué hábito raro tienes que poca gente conoce?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v048",
+          "texto": "Si ganaras la lotería mañana, ¿qué es lo primero que harías?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v049",
+          "texto": "¿Qué cosa infantil todavía haces?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v050",
+          "texto": "¿Qué es lo más espontáneo que has hecho?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v051",
+          "texto": "¿Qué meta tienes para el próximo año?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v052",
+          "texto": "¿Cuál es tu comida peruana favorita y dónde la comes mejor?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v053",
+          "texto": "¿A qué le tienes miedo aunque a otros les parezca ridículo?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v054",
+          "texto": "¿Cuál fue tu peor corte de pelo?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v055",
+          "texto": "¿Cuál es el mejor consejo que te han dado?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v056",
+          "texto": "¿Cómo fue tu primera cita?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v057",
+          "texto": "¿Quién fue tu primer amor platónico?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v058",
+          "texto": "¿Qué es lo más cursi que has hecho por alguien?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v059",
+          "texto": "¿Alguien que te gustaba te dejó en visto alguna vez? ¿Qué pasó después?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v060",
+          "texto": "¿Qué es lo primero en lo que te fijas cuando alguien te gusta?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v061",
+          "texto": "¿Cuál fue la excusa más rara que usaste para no ir a una cita?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v062",
+          "texto": "Si tienes pareja, ¿cómo fue su primera conversación? Si no, ¿cómo sería tu primera cita ideal?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v063",
+          "texto": "¿Alguna vez te gustó alguien de tu grupo de amigos y nadie se enteró?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v064",
+          "texto": "¿Cuál es el mensaje más vergonzoso que mandaste al chat equivocado?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v065",
+          "texto": "¿Qué famoso o famosa es tu crush?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v066",
+          "texto": "¿Te has declarado alguna vez? ¿Cómo te fue?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v067",
+          "texto": "¿Cuánto tiempo revisaste las redes de alguien que te gustaba antes de hablarle?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v068",
+          "texto": "¿Qué canción le dedicarías a la persona que te gusta?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v069",
+          "texto": "¿Qué es lo más atrevido que has hecho en una fiesta?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "v070",
+          "texto": "¿Alguna vez tartamudeaste en una cita? ¿Cómo reaccionó la otra persona?",
+          "categoria": "atrevida",
+          "segundos": 0,
+          "activa": true
+        }
+      ]
+    },
+    "retos": {
+      "nombre": "Reto",
+      "categorias": [
+        {
+          "id": "mesa",
+          "nombre": "En la mesa",
+          "activa": true
+        },
+        {
+          "id": "celular",
+          "nombre": "Con el celular",
+          "activa": true
+        },
+        {
+          "id": "afuera",
+          "nombre": "En otra mesa",
+          "activa": true
+        },
+        {
+          "id": "micro",
+          "nombre": "Micro abierto",
+          "activa": true
+        }
+      ],
+      "cartas": [
+        {
+          "id": "r001",
+          "texto": "Presenta a la persona de tu derecha como si fuera la invitada estrella de un programa de televisión.",
+          "categoria": "mesa",
+          "segundos": 30,
+          "activa": true
+        },
+        {
+          "id": "r002",
+          "texto": "Cuenta un chiste. Si nadie se ríe, cuenta otro.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r003",
+          "texto": "Di en voz alta este trabalenguas: tres tristes tigres tragaban trigo en un trigal. Si tartamudeas en el camino, vale doble.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r004",
+          "texto": "Habla sin parar sobre tu comida favorita hasta que se acabe el tiempo.",
+          "categoria": "mesa",
+          "segundos": 30,
+          "activa": true
+        },
+        {
+          "id": "r005",
+          "texto": "Narra lo que está pasando en la mesa como si fueras narrador de fútbol.",
+          "categoria": "mesa",
+          "segundos": 30,
+          "activa": true
+        },
+        {
+          "id": "r006",
+          "texto": "Cuéntale a la mesa algo tuyo que nadie aquí sepa.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r007",
+          "texto": "Di tu nombre completo tartamudeando a propósito en la primera sílaba. Si no tartamudeas, inténtalo igual.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r008",
+          "texto": "Haz un brindis por la mesa.",
+          "categoria": "mesa",
+          "segundos": 20,
+          "activa": true
+        },
+        {
+          "id": "r009",
+          "texto": "Vende un objeto de la mesa, como una servilleta o un vaso, como si fuera un comercial de televisión.",
+          "categoria": "mesa",
+          "segundos": 30,
+          "activa": true
+        },
+        {
+          "id": "r010",
+          "texto": "Enseña a la mesa la última foto de tu galería que puedas mostrar y cuenta su historia.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r011",
+          "texto": "Hazle una pregunta a cada persona de la mesa mirándola a los ojos.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r012",
+          "texto": "Explica cómo se prepara tu plato favorito como si fueras chef de televisión.",
+          "categoria": "mesa",
+          "segundos": 40,
+          "activa": true
+        },
+        {
+          "id": "r013",
+          "texto": "Cuenta una anécdota corta tartamudeando a propósito al menos tres veces.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r014",
+          "texto": "Dile a cada persona de la mesa algo que te cae bien de ella.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r015",
+          "texto": "Anuncia la siguiente ronda con voz de locutor de radio.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r016",
+          "texto": "Canta el coro de una canción que todos conozcan. La mesa puede acompañarte.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r017",
+          "texto": "Hasta tu próximo turno, empieza cada cosa que digas con un tartamudeo voluntario.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r018",
+          "texto": "Mira a los ojos a la persona de tu izquierda y dile tres veces tu palabra más difícil.",
+          "categoria": "mesa",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r019",
+          "texto": "Mándale un audio a un amigo o familiar contándole dónde estás. Tartamudea a propósito al menos una vez.",
+          "categoria": "celular",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r020",
+          "texto": "Llama a alguien de tus contactos con el altavoz puesto y pregúntale cuál es su recuerdo favorito contigo.",
+          "categoria": "celular",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r021",
+          "texto": "Mándale un audio a tu mamá, a tu papá o a quien tú quieras diciéndole algo bonito.",
+          "categoria": "celular",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r022",
+          "texto": "Graba un audio presentándote y mándalo al grupo de WhatsApp de la reunión.",
+          "categoria": "celular",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r023",
+          "texto": "Llama a un restaurante o una pollería y pregunta hasta qué hora atienden.",
+          "categoria": "celular",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r024",
+          "texto": "Mándale un audio de saludo a alguien con quien no hablas hace tiempo.",
+          "categoria": "celular",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r025",
+          "texto": "Graba una nota de voz cantando Feliz cumpleaños y mándasela a alguien, aunque no sea su cumpleaños.",
+          "categoria": "celular",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r026",
+          "texto": "Llama a alguien y explícale qué es la tartamudez en menos de un minuto.",
+          "categoria": "celular",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r027",
+          "texto": "Graba un video corto contando por qué viniste hoy. Si quieres, súbelo a tus estados.",
+          "categoria": "celular",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r028",
+          "texto": "Ve a otra mesa, preséntate y pregúntale a alguien su nombre y de dónde viene.",
+          "categoria": "afuera",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r029",
+          "texto": "Ve a otra mesa, averigua qué reto les tocó y regresa a contarlo.",
+          "categoria": "afuera",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r030",
+          "texto": "Busca a alguien de otra mesa con quien todavía no hayas hablado y hazle un cumplido.",
+          "categoria": "afuera",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r031",
+          "texto": "Pide algo en la barra o a quien esté atendiendo usando tu palabra más difícil.",
+          "categoria": "afuera",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r032",
+          "texto": "Ve a otra mesa y cuéntales un chiste.",
+          "categoria": "afuera",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r033",
+          "texto": "Consigue que alguien de otra mesa te diga cuál es su palabra más difícil.",
+          "categoria": "afuera",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r034",
+          "texto": "Ve a otra mesa y propón un brindis con ellos.",
+          "categoria": "afuera",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r035",
+          "texto": "Pregúntale a alguien de otra mesa qué consejo le daría a quien recién empieza a hablar de su tartamudez.",
+          "categoria": "afuera",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r036",
+          "texto": "Sube al micro abierto y preséntate. Di tu nombre, a qué te dedicas y algo que te guste.",
+          "categoria": "micro",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r037",
+          "texto": "En el micro abierto, cuenta por qué viniste hoy.",
+          "categoria": "micro",
+          "segundos": 60,
+          "activa": true
+        },
+        {
+          "id": "r038",
+          "texto": "En el micro abierto, mándale un saludo a alguien de la sala.",
+          "categoria": "micro",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r039",
+          "texto": "En el micro abierto, di una frase que te habría gustado escuchar cuando eras niño o niña.",
+          "categoria": "micro",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r040",
+          "texto": "Ve al micro abierto con alguien de tu mesa y presenten juntos a su mesa.",
+          "categoria": "micro",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r041",
+          "texto": "En el micro abierto, cuenta un chiste o una anécdota corta.",
+          "categoria": "micro",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "r042",
+          "texto": "En el micro abierto, lee la última verdad que salió en tu mesa y respóndela tú.",
+          "categoria": "micro",
+          "segundos": 0,
+          "activa": true
+        }
+      ]
+    },
+    "probable": {
+      "nombre": "¿Quién es más probable?",
+      "categorias": [
+        {
+          "id": "general",
+          "nombre": "General",
+          "activa": true
+        }
+      ],
+      "cartas": [
+        {
+          "id": "p001",
+          "texto": "¿Quién es más probable que llegue tarde a su propia boda?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p002",
+          "texto": "¿Quién es más probable que se haga famoso en TikTok?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p003",
+          "texto": "¿Quién es más probable que suba primero al micro abierto?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p004",
+          "texto": "¿Quién es más probable que se coma lo que queda en el plato de los demás?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p005",
+          "texto": "¿Quién es más probable que llore viendo una película animada?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p006",
+          "texto": "¿Quién es más probable que se pierda aunque esté usando el GPS?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p007",
+          "texto": "¿Quién es más probable que sea el alma de la fiesta?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p008",
+          "texto": "¿Quién es más probable que mande audios de cinco minutos?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p009",
+          "texto": "¿Quién es más probable que se ría en el momento menos indicado?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p010",
+          "texto": "¿Quién es más probable que adopte diez gatos?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p011",
+          "texto": "¿Quién es más probable que organice la próxima reunión?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p012",
+          "texto": "¿Quién es más probable que termine dando una charla TED?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p013",
+          "texto": "¿Quién es más probable que olvide el cumpleaños de su mejor amigo?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p014",
+          "texto": "¿Quién es más probable que viaje solo o sola al otro lado del mundo?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p015",
+          "texto": "¿Quién es más probable que se quede dormido en el cine?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p016",
+          "texto": "¿Quién es más probable que gane un concurso de karaoke?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p017",
+          "texto": "¿Quién es más probable que haga amigos en la cola del banco?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p018",
+          "texto": "¿Quién es más probable que cuente el mejor chiste de la noche?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p019",
+          "texto": "¿Quién es más probable que se aprenda el nombre de todos en la reunión?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p020",
+          "texto": "¿Quién es más probable que se ofrezca a pedir la cuenta?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p021",
+          "texto": "¿Quién es más probable que conteste primero el teléfono en una oficina?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "p022",
+          "texto": "¿Quién es más probable que se vuelva youtuber?",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        }
+      ]
+    },
+    "temas": {
+      "nombre": "Tema relámpago",
+      "categorias": [
+        {
+          "id": "general",
+          "nombre": "General",
+          "activa": true
+        }
+      ],
+      "cartas": [
+        {
+          "id": "t001",
+          "texto": "El mejor viaje de tu vida",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t002",
+          "texto": "Tu primer trabajo",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t003",
+          "texto": "Qué harías con un día libre y sin gastar plata",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t004",
+          "texto": "Una aplicación que no puedes dejar de usar",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t005",
+          "texto": "Tu película favorita, sin decir el título",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t006",
+          "texto": "Un profesor o profesora que te marcó",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t007",
+          "texto": "La mejor decisión que has tomado",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t008",
+          "texto": "Tu mascota, real o imaginaria",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t009",
+          "texto": "Cómo sería tu casa ideal",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t010",
+          "texto": "Por qué deberíamos hacer esta reunión cada mes",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t011",
+          "texto": "Un invento que el mundo necesita",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t012",
+          "texto": "Tu equipo o tu deporte favorito",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t013",
+          "texto": "Algo que aprendiste este año",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t014",
+          "texto": "Lo que harías si fueras presidente por un día",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t015",
+          "texto": "Tu lugar favorito de Lima",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t016",
+          "texto": "Una costumbre de tu familia",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t017",
+          "texto": "Defiende la piña en la pizza",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t018",
+          "texto": "Tu desayuno perfecto",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t019",
+          "texto": "Algo que siempre te hace reír",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        },
+        {
+          "id": "t020",
+          "texto": "El ceviche contra el lomo saltado",
+          "categoria": "general",
+          "segundos": 0,
+          "activa": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Verdad o reto · Habla Libre</title>
+  <meta name="description" content="Juegos para las mesas de la reunión de Habla Libre: ruleta con los nombres de la mesa, verdad o reto, ¿quién es más probable? y tema relámpago." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#1d2150" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:title" content="Verdad o reto · Habla Libre" />
+  <meta property="og:description" content="Abre el juego de tu mesa, escribe los nombres y giren la ruleta." />
+  <meta property="og:url" content="https://escuelaconconfianza.com/juego/" />
+  <meta property="og:image" content="https://escuelaconconfianza.com/images/juego/compartir.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Cartas de verdad y reto del juego de Habla Libre" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://escuelaconconfianza.com/images/juego/compartir.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/juego/icono.png?v=20261212" />
+  <link rel="apple-touch-icon" href="/images/juego/icono.png?v=20261212" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" />
+  <link rel="stylesheet" href="/juego/juego.css?v=20261212" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Inicio -->
+    <section class="pantalla" id="p-inicio" aria-labelledby="titulo-inicio">
+      <div class="marca">
+        <img class="marca__logo" id="logo-inicio" alt="" hidden />
+        <span class="marca__texto" data-t="organiza">Habla Libre</span>
+      </div>
+
+      <div class="baraja" aria-hidden="true">
+        <div class="baraja__carta baraja__carta--tema"><span>Tema</span></div>
+        <div class="baraja__carta baraja__carta--reto"><span data-t="botonReto">Reto</span></div>
+        <div class="baraja__carta baraja__carta--verdad"><span data-t="botonVerdad">Verdad</span></div>
+      </div>
+
+      <h1 class="titulo-juego" id="titulo-inicio" data-t="titulo">Verdad o reto</h1>
+      <p class="texto-inicio" data-t="descripcion"></p>
+
+      <p class="aviso" id="estado-carga" role="status">Cargando las cartas…</p>
+
+      <div class="pila-botones">
+        <button class="boton boton--grande" type="button" id="b-empezar" data-t="botonEmpezar" disabled>Empezar en mi mesa</button>
+        <button class="boton boton--suave" type="button" id="b-seguir" hidden>Seguir con la mesa de antes</button>
+        <button class="boton boton--texto" type="button" id="b-reintentar" hidden>Volver a cargar las cartas</button>
+      </div>
+
+      <p class="pie" data-t="pie"></p>
+    </section>
+
+    <!-- Nombres -->
+    <section class="pantalla" id="p-nombres" aria-labelledby="titulo-nombres" hidden>
+      <button class="boton-volver" type="button" data-volver>Volver</button>
+      <h1 class="titulo" id="titulo-nombres" data-t="tituloNombres">Nombres de la mesa</h1>
+      <p class="ayuda" data-t="ayudaNombres"></p>
+
+      <label class="campo">
+        <span class="campo__etiqueta">Número o nombre de la mesa (opcional)</span>
+        <input class="campo__entrada" id="i-mesa" type="text" maxlength="24" autocomplete="off" placeholder="Por ejemplo, Mesa 3" />
+      </label>
+
+      <form class="fila-nombre" id="f-nombre" autocomplete="off">
+        <label class="campo campo--crece">
+          <span class="campo__etiqueta">Nombre</span>
+          <input class="campo__entrada" id="i-nombre" type="text" maxlength="20" enterkeyhint="done" autocapitalize="words" />
+        </label>
+        <button class="boton boton--anadir" type="submit">Añadir</button>
+      </form>
+      <p class="error" id="error-nombre" role="alert"></p>
+
+      <ul class="lista-nombres" id="lista-nombres"></ul>
+      <p class="conteo" id="conteo-nombres" aria-live="polite"></p>
+
+      <button class="boton boton--grande" type="button" id="b-listo-nombres" disabled>Listo</button>
+    </section>
+
+    <!-- Acuerdos -->
+    <section class="pantalla" id="p-acuerdos" aria-labelledby="titulo-acuerdos" hidden>
+      <button class="boton-volver" type="button" data-volver>Volver</button>
+      <h1 class="titulo" id="titulo-acuerdos" data-t="tituloAcuerdos">Acuerdos de la mesa</h1>
+      <p class="ayuda" data-t="ayudaAcuerdos"></p>
+      <ul class="acuerdos" id="lista-acuerdos"></ul>
+      <button class="boton boton--grande" type="button" id="b-a-jugar">Empezar a jugar</button>
+    </section>
+
+    <!-- Juego -->
+    <section class="pantalla pantalla--juego" id="p-juego" aria-label="Juego" hidden>
+      <header class="barra">
+        <div class="marca marca--chica">
+          <img class="marca__logo" id="logo-juego" alt="" hidden />
+          <span class="marca__texto" data-t="organiza">Habla Libre</span>
+        </div>
+        <span class="barra__mesa" id="texto-mesa"></span>
+        <button class="boton-menu" type="button" id="b-menu" aria-haspopup="dialog">Menú</button>
+      </header>
+
+      <div class="modos" role="tablist" aria-label="Juego">
+        <button class="modo" type="button" role="tab" data-modo="verdadReto" id="tab-verdadReto"><span class="modo__punto"></span><span data-t="modoVerdadReto">Verdad o reto</span></button>
+        <button class="modo" type="button" role="tab" data-modo="probable" id="tab-probable"><span class="modo__punto"></span><span data-t="modoProbable">¿Quién es más probable?</span></button>
+        <button class="modo" type="button" role="tab" data-modo="tema" id="tab-tema"><span class="modo__punto"></span><span data-t="modoTema">Tema relámpago</span></button>
+      </div>
+
+      <p class="ayuda ayuda--modo" id="ayuda-modo"></p>
+
+      <div class="zona-ruleta" id="zona-ruleta">
+        <div class="ruleta" id="ruleta">
+          <canvas class="ruleta__lienzo" id="lienzo" role="img" aria-label="Ruleta con los nombres de la mesa"></canvas>
+          <div class="ruleta__puntero" aria-hidden="true"></div>
+        </div>
+        <button class="boton boton--grande boton--girar" type="button" id="b-girar">Girar la ruleta</button>
+        <p class="conteo" id="texto-ronda" aria-live="polite"></p>
+      </div>
+
+      <div class="zona-probable" id="zona-probable" hidden>
+        <article class="carta carta--probable" id="carta-probable" aria-live="polite">
+          <p class="carta__texto" id="texto-probable"></p>
+        </article>
+        <div class="acciones">
+          <button class="boton boton--grande" type="button" id="b-siguiente-probable">Siguiente carta</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carta -->
+    <section class="pantalla pantalla--carta" id="p-carta" aria-label="Carta" hidden>
+      <article class="carta" id="carta" aria-live="polite">
+        <p class="carta__tipo" id="carta-tipo"></p>
+        <p class="carta__categoria" id="carta-categoria"></p>
+        <p class="carta__texto" id="carta-texto"></p>
+
+        <div class="temporizador" id="temporizador" hidden>
+          <div class="temporizador__barra"><span id="temporizador-relleno"></span></div>
+          <p class="temporizador__numero" id="temporizador-numero" aria-live="off"></p>
+          <button class="boton boton--carta" type="button" id="b-tiempo"></button>
+        </div>
+      </article>
+
+      <div class="acciones">
+        <button class="boton boton--grande" type="button" id="b-listo">Listo, siguiente turno</button>
+        <div class="acciones__fila">
+          <button class="boton boton--suave" type="button" id="b-cambiar">Cambiar carta</button>
+          <button class="boton boton--suave" type="button" id="b-mesa-pregunta" data-t="tituloPreguntaMesa">La mesa pregunta</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- A quién le tocó -->
+  <dialog class="hoja" id="d-turno" aria-labelledby="turno-nombre">
+    <p class="hoja__nombre" id="turno-nombre"></p>
+    <p class="ayuda" id="turno-ayuda"></p>
+    <div class="eleccion" id="eleccion">
+      <button class="boton-eleccion boton-eleccion--verdad" type="button" id="b-verdad" data-t="botonVerdad">Verdad</button>
+      <button class="boton-eleccion boton-eleccion--reto" type="button" id="b-reto" data-t="botonReto">Reto</button>
+    </div>
+    <button class="boton boton--grande" type="button" id="b-ver-tema" hidden>Ver el tema</button>
+    <button class="boton boton--texto" type="button" id="b-paso" data-t="botonPaso">Paso esta vez</button>
+  </dialog>
+
+  <!-- Menú y ajustes -->
+  <dialog class="hoja hoja--menu" id="d-menu" aria-labelledby="titulo-menu">
+    <div class="hoja__cabecera">
+      <h2 class="hoja__titulo" id="titulo-menu">Menú</h2>
+      <button class="boton boton--texto" type="button" data-cerrar>Cerrar</button>
+    </div>
+
+    <div class="menu-botones">
+      <button class="boton boton--suave" type="button" id="m-acuerdos" data-t="tituloAcuerdos">Acuerdos de la mesa</button>
+      <button class="boton boton--suave" type="button" id="m-nombres">Cambiar los nombres</button>
+    </div>
+
+    <fieldset class="grupo">
+      <legend class="grupo__titulo">Preguntas de verdad que pueden salir</legend>
+      <div id="filtros-verdades"></div>
+    </fieldset>
+
+    <fieldset class="grupo">
+      <legend class="grupo__titulo">Retos que pueden salir</legend>
+      <div id="filtros-retos"></div>
+    </fieldset>
+
+    <fieldset class="grupo">
+      <legend class="grupo__titulo">Ruleta</legend>
+      <label class="interruptor">
+        <input type="checkbox" id="o-sin-repetir" />
+        <span>Que nadie repita hasta que todos hayan jugado</span>
+      </label>
+      <label class="interruptor">
+        <input type="checkbox" id="o-sonido" />
+        <span>Sonido al girar</span>
+      </label>
+    </fieldset>
+
+    <fieldset class="grupo">
+      <legend class="grupo__titulo">Tiempo del tema relámpago</legend>
+      <select class="campo__entrada" id="o-segundos" aria-label="Segundos del tema relámpago">
+        <option value="20">20 segundos</option>
+        <option value="30">30 segundos</option>
+        <option value="45">45 segundos</option>
+        <option value="60">1 minuto</option>
+        <option value="90">1 minuto y medio</option>
+      </select>
+    </fieldset>
+
+    <button class="boton boton--texto boton--peligro" type="button" id="m-reiniciar">Borrar la mesa y empezar de nuevo</button>
+  </dialog>
+
+  <script src="/juego/juego.js?v=20261212"></script>
+</body>
+</html>
