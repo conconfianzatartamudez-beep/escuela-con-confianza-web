@@ -135,6 +135,40 @@ textarea.campo__entrada {
   line-height: 1.4;
 }
 
+.campo__clave {
+  position: relative;
+}
+
+.campo__clave .campo__entrada {
+  padding-right: 3rem;
+}
+
+.campo__ojo {
+  position: absolute;
+  top: 50%;
+  right: 0.3rem;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--tinta-suave);
+  cursor: pointer;
+}
+
+.campo__ojo:hover {
+  color: var(--tinta);
+}
+
+.campo__ojo:focus-visible {
+  outline: 2px solid #6b5cff;
+  outline-offset: 1px;
+}
+
 .campo__entrada:focus {
   outline: none;
   border-color: #6b5cff;

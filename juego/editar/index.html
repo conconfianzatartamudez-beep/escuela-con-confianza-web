@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" />
-  <link rel="stylesheet" href="/juego/editar/editar.css?v=20261212" />
+  <link rel="stylesheet" href="/juego/editar/editar.css?v=20261212b" />
 </head>
 <body>
 
@@ -18,10 +18,16 @@
     <h1 class="entrada__titulo">Editor del juego</h1>
     <p>Aquí se cambian las cartas, los textos, el logo y los colores del juego de mesa. Usa la misma contraseña del panel de la web.</p>
     <form id="f-entrada" class="entrada__form">
-      <label class="campo">
-        <span class="campo__etiqueta">Contraseña</span>
-        <input class="campo__entrada" id="campo-clave" type="password" autocomplete="current-password" />
-      </label>
+      <div class="campo">
+        <label class="campo__etiqueta" for="campo-clave">Contraseña</label>
+        <div class="campo__clave">
+          <input class="campo__entrada" id="campo-clave" type="password" autocomplete="current-password" />
+          <button class="campo__ojo" id="b-ver-clave" type="button" aria-label="Mostrar la contraseña" aria-pressed="false">
+            <svg class="ojo-abierto" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            <svg class="ojo-cerrado" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M3 3l18 18"/><path d="M10.6 5.1A10.8 10.8 0 0 1 12 5c6.5 0 10 7 10 7a17.6 17.6 0 0 1-3.2 4.2"/><path d="M6.6 6.6C3.7 8.5 2 12 2 12s3.5 7 10 7a10.4 10.4 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
+          </button>
+        </div>
+      </div>
       <button class="boton boton--principal" id="boton-entrar" type="submit">Entrar</button>
       <p class="error" id="error-entrada" role="alert"></p>
     </form>
@@ -63,6 +69,6 @@
     </div>
   </div>
 
-  <script src="/juego/editar/editar.js?v=20261212c"></script>
+  <script src="/juego/editar/editar.js?v=20261212d"></script>
 </body>
 </html>
