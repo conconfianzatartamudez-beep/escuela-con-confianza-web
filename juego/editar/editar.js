@@ -228,7 +228,7 @@
       publicado = JSON.stringify(datos);
       pintarPanel();
       refrescarBarra();
-      avisar((r.mensaje || "Cambios publicados.") + " Quien ya tenga el juego abierto verá los cambios al recargar la página.", "ok");
+      avisar((r.mensaje || "Cambios publicados.") + " Quien ya tenga el juego abierto en hablalibre-juego.netlify.app verá los cambios al recargar la página.", "ok");
     } catch (e) {
       avisar("No se pudo publicar. " + e.message, "error");
     } finally {

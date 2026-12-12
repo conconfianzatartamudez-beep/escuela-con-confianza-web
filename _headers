@@ -17,6 +17,10 @@
 /data/*
   Cache-Control: public, max-age=30, must-revalidate
 
+# El juego de Habla Libre vive en hablalibre-juego.netlify.app y lee sus cartas de aquí
+/data/juego/*
+  Access-Control-Allow-Origin: *
+
 # Invitaciones de calendario de los eventos de /anuncios
 /anuncios/*/evento.ics
   Content-Type: text/calendar; charset=utf-8
