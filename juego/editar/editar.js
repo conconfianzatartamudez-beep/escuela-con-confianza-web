@@ -89,14 +89,27 @@
   /* ================= API ================= */
 
   async function llamarApi(metodo, cuerpo, consulta) {
-    const respuesta = await fetch(API + (consulta || ""), {
-      method: metodo,
-      headers: {
-        "x-panel-clave": clave,
-        ...(cuerpo ? { "content-type": "application/json" } : {}),
-      },
-      body: cuerpo ? JSON.stringify(cuerpo) : undefined,
-    });
+    let respuesta;
+    try {
+      respuesta = await fetch(API + (consulta || ""), {
+        method: metodo,
+        redirect: "manual",
+        headers: {
+          "x-panel-clave": clave,
+          ...(cuerpo ? { "content-type": "application/json" } : {}),
+        },
+        body: cuerpo ? JSON.stringify(cuerpo) : undefined,
+      });
+    } catch (e) {
+      throw new Error("No hubo conexión con la web. Revisa el internet y vuelve a intentar.");
+    }
+    // Cloudflare Access protege /api/panel. Si el ingreso con el correo venció (o la página
+    // se abrió antes de entrar), la respuesta es una redirección a la pantalla de ingreso.
+    if (respuesta.type === "opaqueredirect" || respuesta.status === 0 || (respuesta.status >= 300 && respuesta.status < 400)) {
+      const err = new Error("Tu ingreso con el correo venció. Vuelve a cargar la página para entrar de nuevo.");
+      err.sinIngreso = true;
+      throw err;
+    }
     const resultado = await respuesta.json().catch(() => ({ ok: false, mensaje: "El servidor respondió algo que no se entiende." }));
     if (respuesta.status === 401) {
       sessionStorage.removeItem("panel_clave");
@@ -145,10 +158,20 @@
     try {
       await cargar();
       sessionStorage.setItem("panel_clave", clave);
+      sessionStorage.removeItem("juego_reingreso");
       $("#vista-entrada").hidden = true;
       $("#vista-editor").hidden = false;
       elegirPanel(location.hash.slice(1) || "verdades");
     } catch (e) {
+      if (e.sinIngreso && !sessionStorage.getItem("juego_reingreso")) {
+        // Recarga una sola vez: Cloudflare pide el correo y luego vuelve aquí con la clave guardada.
+        sessionStorage.setItem("juego_reingreso", "1");
+        sessionStorage.setItem("panel_clave", clave);
+        $("#error-entrada").textContent = "Hay que entrar de nuevo con tu correo. Cargando…";
+        location.reload();
+        return;
+      }
+      sessionStorage.removeItem("juego_reingreso");
       $("#error-entrada").textContent = e.message;
       $("#vista-entrada").hidden = false;
       $("#vista-editor").hidden = true;
