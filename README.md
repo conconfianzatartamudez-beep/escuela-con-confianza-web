@@ -138,8 +138,10 @@ esta web en cada visita. `/juego` de esta web redirige allí (ver `_redirects`) 
 
 - **Cartas y textos:** `data/juego/verdad-o-reto.json`. Se editan desde
   `escuelaconconfianza.com/juego/editar/` con la misma contraseña del panel (usa
-  `functions/api/panel.js` con `tipo=juego`). Ahí también se sube el logo (queda en
-  `images/juego/`) y se cambian los colores.
+  `functions/api/panel.js` con `tipo=juego`). Ahí también se cambian los colores y se puede subir
+  otro logo (queda en `images/juego/`). Si no se sube ninguno, el juego usa el logo de Habla
+  Libre que trae consigo, `images/juego/logo-habla-libre.png`, sacado en vector de una
+  constancia oficial de Habla Libre (I Festival de la Tartamudez, 2020).
 - **La mesa se guarda en el celular** (`localStorage`): nombres, filtros y cartas ya usadas.
   También se guarda una copia de las cartas, así que si se cae el internet del local el juego
   sigue funcionando.

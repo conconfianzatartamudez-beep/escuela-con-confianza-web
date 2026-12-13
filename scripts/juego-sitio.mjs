@@ -38,7 +38,7 @@ if (html.includes("escuelaconconfianza.com/juego") || html.includes("escuelaconc
 }
 writeFileSync(join(salida, "index.html"), html);
 
-for (const archivo of ["juego/juego.js", "juego/juego.css", "images/juego/icono.png", "images/juego/compartir.png"]) {
+for (const archivo of ["juego/juego.js", "juego/juego.css", "images/juego/icono.png", "images/juego/icono-512.png", "images/juego/compartir.png", "images/juego/logo-habla-libre.png"]) {
   copyFileSync(join(RAIZ, archivo), join(salida, archivo));
 }
 

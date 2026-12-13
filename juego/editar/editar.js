@@ -41,7 +41,7 @@
   // Textos de las pantallas, en el orden en que aparecen en el juego.
   const TEXTOS = [
     { titulo: "Pantalla de inicio" },
-    { clave: "organiza", etiqueta: "Nombre de la organización", ayuda: "Se muestra arriba cuando no hay logo, y como texto alternativo del logo." },
+    { clave: "organiza", etiqueta: "Nombre de la organización", ayuda: "Lo leen los lectores de pantalla en lugar del logo, y se muestra si el logo no carga." },
     { clave: "titulo", etiqueta: "Título del juego" },
     { clave: "descripcion", etiqueta: "Descripción", largo: true },
     { clave: "botonEmpezar", etiqueta: "Botón para empezar" },
@@ -662,6 +662,9 @@
 
   /* ================= Logo y colores ================= */
 
+  // Logo de Habla Libre que viene con el juego. Se usa mientras no se suba otro.
+  const LOGO_DEFECTO = "/images/juego/logo-habla-libre.png?v=20261213";
+
   function pintarApariencia(caja) {
     const ap = datos.apariencia;
 
@@ -670,8 +673,7 @@
     vista.style.setProperty("--fondo-juego", ap.colorFondo || "#1d2150");
     const pintarVista = (src) => {
       vista.textContent = "";
-      if (src) vista.append(el("img", { src, alt: "Logo actual" }));
-      else vista.append(el("span", { text: (datos.textos.organiza || "Habla Libre") + " (sin logo, se muestra el nombre)" }));
+      vista.append(el("img", { src: src || LOGO_DEFECTO, alt: "Logo actual" }));
     };
     pintarVista(ap.logo);
 
@@ -700,16 +702,16 @@
         el("h2", { class: "seccion__titulo", text: "Logo" }),
         el("p", {
           class: "seccion__ayuda",
-          text: "Se muestra arriba en la pantalla de inicio y en la pantalla de juego, sobre el color de fondo. Funciona mejor un logo en blanco o claro, en PNG con fondo transparente.",
+          text: "Se muestra arriba en la pantalla de inicio y en la pantalla de juego, sobre el color de fondo. El juego ya trae el logo de Habla Libre. Si se sube otro, conviene que sea PNG con fondo transparente.",
         }),
         vista,
         el("div", { class: "fila-botones" }, [
-          el("button", { class: "boton boton--principal", type: "button", text: ap.logo ? "Cambiar el logo" : "Subir el logo", onclick: () => archivo.click() }),
+          el("button", { class: "boton boton--principal", type: "button", text: "Cambiar el logo", onclick: () => archivo.click() }),
           ap.logo
             ? el("button", {
                 class: "boton boton--texto boton--peligro",
                 type: "button",
-                text: "Quitar el logo",
+                text: "Volver al logo de Habla Libre",
                 onclick: () => {
                   ap.logo = "";
                   cambio();

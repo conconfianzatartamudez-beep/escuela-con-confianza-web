@@ -176,8 +176,10 @@
 
     ["#logo-inicio", "#logo-juego"].forEach((sel) => {
       const img = $(sel);
-      if (ap.logo) {
-        img.src = /^\//.test(ap.logo) ? ORIGEN + ap.logo : ap.logo;
+      // Sin logo en el editor se usa el de Habla Libre que viene con el juego.
+      const src = ap.logo ? (/^\//.test(ap.logo) ? ORIGEN + ap.logo : ap.logo) : img.dataset.defecto;
+      if (src) {
+        if (img.getAttribute("src") !== src) img.src = src;
         img.alt = t("organiza");
         img.hidden = false;
         img.onerror = () => {

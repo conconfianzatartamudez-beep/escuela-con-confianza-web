@@ -82,9 +82,12 @@ select {
   min-height: 2.5rem;
 }
 
+/* El logo de Habla Libre es casi cuadrado: se fija el alto y el ancho sale solo. */
 .marca__logo {
-  max-height: 3.25rem;
-  max-width: 11rem;
+  display: block;
+  height: 6rem;
+  width: auto;
+  max-width: 12rem;
   object-fit: contain;
 }
 
@@ -103,9 +106,13 @@ select {
   clip: rect(0 0 0 0);
 }
 
+.marca--chica {
+  min-height: 0;
+}
+
 .marca--chica .marca__logo {
-  max-height: 2.1rem;
-  max-width: 7.5rem;
+  height: 3rem;
+  max-width: 6rem;
 }
 
 .marca--chica .marca__texto {
@@ -113,6 +120,11 @@ select {
 }
 
 /* ---------- Inicio ---------- */
+
+/* Con el logo arriba, las cartas suben un poco para no dejar un hueco. */
+.marca + .baraja {
+  margin-top: 0;
+}
 
 .baraja {
   position: relative;
