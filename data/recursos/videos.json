@@ -11,9 +11,120 @@
         "invitaciones"
       ],
       "principalCategories": [
+        "destacados",
         "invitaciones"
       ],
       "duration": ""
+    },
+    {
+      "id": "mi-hijo-tartamudea-despues-de-la-terapia",
+      "title": "Mi hijo tartamudea, cómo lo ayudo después de la terapia",
+      "youtubeId": "IFjkFhkFA08",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IFjkFhkFA08",
+      "audience": "familiares",
+      "categories": [
+        "destacados",
+        "familias"
+      ],
+      "principalCategories": [],
+      "duration": "3 min"
+    },
+    {
+      "id": "recuerda-como-se-siente-el-sonido",
+      "title": "¿Te trabas al hablar? Recuerda cómo se siente el sonido",
+      "youtubeId": "VkH11FY4-JI",
+      "youtubeUrl": "https://www.youtube.com/watch?v=VkH11FY4-JI",
+      "audience": "personas",
+      "categories": [
+        "destacados",
+        "estrategias"
+      ],
+      "principalCategories": [],
+      "duration": "3 min"
+    },
+    {
+      "id": "tartamudez-en-el-aula",
+      "title": "Cómo ayudar a un niño con tartamudez en el colegio",
+      "youtubeId": "W6lCDNexkdQ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=W6lCDNexkdQ",
+      "audience": "familiares",
+      "categories": [
+        "familias"
+      ],
+      "principalCategories": [],
+      "duration": "5 min"
+    },
+    {
+      "id": "historia-de-escuela-con-confianza",
+      "title": "La historia de la Escuela Con Confianza",
+      "youtubeId": "BEfeUDQSbag",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BEfeUDQSbag",
+      "audience": "todos",
+      "categories": [
+        "destacados"
+      ],
+      "principalCategories": [],
+      "duration": "5 min"
+    },
+    {
+      "id": "ansiedad-y-tartamudez-en-adultos",
+      "title": "Ansiedad y tartamudez en adultos",
+      "youtubeId": "RVbLitKmDTo",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RVbLitKmDTo",
+      "audience": "personas",
+      "categories": [
+        "abordaje"
+      ],
+      "principalCategories": [],
+      "duration": "7 min"
+    },
+    {
+      "id": "dos-futuros-para-un-nino-que-tartamudea",
+      "title": "Dos futuros para un niño que tartamudea",
+      "youtubeId": "1p-fwY91Ycw",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1p-fwY91Ycw",
+      "audience": "familiares",
+      "categories": [
+        "familias"
+      ],
+      "principalCategories": [],
+      "duration": "4 min"
+    },
+    {
+      "id": "dias-que-tartamudeo-mas-con-un-carro",
+      "title": "Días en los que tartamudeo más, explicado con un carro",
+      "youtubeId": "x7pZjWepVZs",
+      "youtubeUrl": "https://www.youtube.com/watch?v=x7pZjWepVZs",
+      "audience": "personas",
+      "categories": [
+        "abordaje"
+      ],
+      "principalCategories": [],
+      "duration": "3 min"
+    },
+    {
+      "id": "tartamudez-y-cambiar-palabras",
+      "title": "Tartamudez y cambiar palabras",
+      "youtubeId": "ABv35cUu7_A",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ABv35cUu7_A",
+      "audience": "personas",
+      "categories": [
+        "estrategias"
+      ],
+      "principalCategories": [],
+      "duration": "7 min"
+    },
+    {
+      "id": "dias-que-tartamudeo-mas-variabilidad",
+      "title": "Días en los que tartamudeo más. La variabilidad de la tartamudez",
+      "youtubeId": "lIVm_QVya50",
+      "youtubeUrl": "https://www.youtube.com/watch?v=lIVm_QVya50",
+      "audience": "personas",
+      "categories": [
+        "abordaje"
+      ],
+      "principalCategories": [],
+      "duration": "9 min"
     },
     {
       "id": "burlas-y-tartamudez-como-responder",
