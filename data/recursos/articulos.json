@@ -1,6 +1,259 @@
 {
   "articulos": [
     {
+      "id": "como-hablar-en-publico-si-tartamudeas",
+      "title": "Cómo hablar en público si tartamudeas",
+      "description": "Al hablar en público, la gente también se fija en el orden de tus ideas, tu voz, tu mirada y tu cuerpo. Qué dicen los estudios y cómo entrenarlo aunque tartamudees.",
+      "image": "images/recursos/como-hablar-en-publico-si-tartamudeas.jpg",
+      "mobileImage": "images/recursos/como-hablar-en-publico-si-tartamudeas-cuadrado.jpg",
+      "url": "/recursos-didacticos/articulos/como-hablar-en-publico-si-tartamudeas/",
+      "featured": true,
+      "date": "2026-12-16",
+      "badge": "",
+      "author": "Lic. T.M. Terapeuta de lenguaje, Adriano Vega.",
+      "references": [
+        "Byrd, C. T., Coalson, G. A., & Werle, D. (2024). Observer-rated outcomes of communication-centered treatment for adults who stutter: A social validation study. PLoS ONE, 19(5), e0303024. https://doi.org/10.1371/journal.pone.0303024",
+        "Werle, D., & Byrd, C. T. (2022). Professors' perceptions and evaluations of students who do and do not stutter following oral presentations. Language, Speech, and Hearing Services in Schools, 53(1), 133–149. https://doi.org/10.1044/2021_LSHSS-21-00069",
+        "Werle, D., Byrd, C. T., & Coalson, G. A. (2023). Impact of self-disclosure and communication competence on perceived listener distraction. Journal of Communication Disorders, 103, 106333. https://doi.org/10.1016/j.jcomdis.2023.106333"
+      ],
+      "body": [
+        {
+          "tipo": "parrafo",
+          "texto": "Te toca exponer en la universidad o presentar algo en el trabajo, y casi toda tu preparación se centra en pensar cómo no trabarte. Cambias las palabras que sientes que se te van a atascar y repites la primera frase en tu cabeza varias veces antes de pararte.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A mucha gente con tartamudez le pasa. Hay personas que se concentran tanto en hablar fluido que dejan de mirar a quien las escucha, y no se dan cuenta de qué expresión tiene su rostro ni de si tiene coherencia lo que dicen. Quien te escucha también se fija en todo eso.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Este artículo sale de la masterclass de oratoria y tartamudez que hicimos el sábado 28 de noviembre de 2026 en Miraflores, Lima. La empecé yo, como terapeuta de lenguaje que también tartamudea, con una primera parte sobre las bases para entender la tartamudez y aspectos de la comunicación a considerar aparte de la fluidez. Después, Vanessa Trebejo, comunicadora social y actriz de doblaje, dio la parte de oratoria. Casi todas las personas que asistieron tartamudean. Esa tarde trabajamos el orden de las ideas para un discurso con coherencia, la voz, la mirada y el cuerpo.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Elementos de la comunicación",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando hablas frente a un grupo, tu mensaje le llega a la gente por varias vías al mismo tiempo. En mi parte de la masterclass las expliqué en tres grupos.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "lista",
+          "texto": "**Las palabras, o lo verbal.** Las palabras que eliges, el orden en que pones las ideas y qué tan claro queda lo que quieres decir.\n**La voz, o lo paralingüístico.** Lo que hace tu voz con esas palabras, como la entonación, el volumen, la velocidad, las pausas y el énfasis que le das a una palabra para que resalte. Aquí también entra la fluidez, es decir, si las palabras te salen de corrido o con tartamudeos.\n**El cuerpo, o lo no verbal.** El contacto visual, las expresiones de la cara, el uso de las manos, la postura y la forma en que te mueves por el espacio.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando tartamudeamos, muchas veces pensamos que para comunicarnos bien solo importa la fluidez. Pero la fluidez es solo una de las cosas que hace la voz, y todo lo demás de los tres grupos se puede trabajar aunque tartamudees. Como dije en la masterclass, la comunicación va mucho más allá de la fluidez, y a veces no le prestamos atención al resto. Una persona puede tartamudear y, al mismo tiempo, ordenar bien sus ideas, mirar a quienes la escuchan, mover las manos con naturalidad y usar la voz para darle fuerza a lo que dice.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "imagen",
+          "texto": "",
+          "pie": "Elementos de la comunicación.",
+          "src": "images/recursos/articulos/como-hablar-en-publico-si-tartamudeas-1.jpg"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Estudios sobre comunicación y tartamudez",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esa misma parte conté algunos estudios que muestran que la forma de comunicarse cambia la impresión que se lleva la gente, aunque la persona tartamudee. Varios son de un equipo de la Universidad de Texas en Austin, en Estados Unidos. Ese equipo llama habilidades de comunicación a nueve cosas concretas, que caben en los tres grupos de arriba. Son el uso del lenguaje, el orden de las ideas, la velocidad, la entonación, el volumen, los gestos, la postura, el contacto visual y la expresión de la cara.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En dos de sus estudios grabaron, para cada uno, varias versiones de un video con una misma persona. En unas versiones tartamudeaba y en otras no, y en unas usaba esas habilidades y en otras no. En el primero, 158 profesores universitarios que piden exposiciones en sus clases vieron una de las versiones de un estudiante exponiendo. Calificaron mejor al estudiante cuando usaba esas habilidades, tartamudeara o no (Werle y Byrd, 2022).",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el segundo, 275 adultos vieron un video de un hombre hablando y dijeron cuánto los distraía escucharlo. En algunas versiones, él contaba al inicio que tartamudea. Lo que más los distrajo fue que se comunicara con pocas habilidades, tartamudeara o no. Cuando el hombre tartamudeaba, el video que menos los distrajo fue aquel en que usaba esas habilidades y también contaba que tartamudea (Werle, Byrd y Coalson, 2023). Cómo mencionarlo al presentarte lo explicamos en la lectura [Presentarse, el reto de quienes tartamudeamos](/recursos-didacticos/articulos/presentarse-el-reto-de-quienes-tartamudeamos/).",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un tercer estudio, 81 personas vieron a un adulto con tartamudez en un simulacro de entrevista de trabajo. A unas les tocó el video grabado antes de que él hiciera una terapia centrada en la comunicación, más allá de la fluidez, y a otras el grabado después. En esa terapia se trabajan las nueve habilidades sin intentar cambiar la forma de tartamudear. Las personas que vieron el video de después calificaron mejor su forma de comunicarse, aunque en los dos videos tartamudeaba más o menos igual (Byrd, Coalson y Werle, 2024). Una de ellas escribió que el entrevistado miraba directamente a los ojos y sonreía.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Orden de las ideas",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las recomendaciones que dio Vanessa en la masterclass siguen esos tres grupos, y en las palabras lo primero es el orden de las ideas. Antes de preparar lo que vas a decir, recomendó preguntarte qué quieres comunicar y a quién se lo vas a decir. No es lo mismo hablarle a un grupo de adultos que dar una charla para niños o para militares.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para el discurso, Vanessa propuso tres partes, que son el inicio, el desarrollo y el cierre. Para que el inicio llame la atención, sugirió empezar con una pregunta o con una anécdota. En el desarrollo van los argumentos o lo que quieres contar. Para el cierre puede servir una pequeña reflexión, una frase o una invitación a actuar. Al terminar la masterclass, cada participante armó con esas tres partes un discurso corto. Empezaba con una anécdota de cuánto le costaba hablar en público de pequeño, seguía con cómo se había sentido esa tarde y terminaba con lo que se llevaba.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "La voz",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "“La voz perfecta no existe”, dijo Vanessa al empezar esta parte. Hay voces más gruesas y otras más agudas, y con cualquiera se puede trabajar. Lo que ayuda es conocer la tuya.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con la voz puedes subir o bajar el tono, hablar más fuerte o más bajito, ir más rápido o más despacio, y hacer pausas cuando el mensaje lo necesita. Al exponer, esos cambios sirven para resaltar lo que quieres que la gente recuerde.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para practicarlo, varios participantes leyeron un mismo texto con distintas emociones, primero con alegría y después molestos o tristes. Para la alegría, Vanessa sugirió sonreír, hablar un poco más rápido y usar la voz un poquito más aguda. Pedía exagerar a propósito, porque esa tarde se trataba de jugar con la voz y de que cada uno conociera la suya.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Contacto visual",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La mirada es parte del cuerpo, pero la contamos aparte porque es lo que más se suele perder al trabarse. Al hablar de esos estudios, pregunté quiénes miran a otro lado cuando se traban, y casi todos levantaron la mano. Mirar a otro lado al trabarte es muy común y casi siempre sale solo. Seguir mirando a la gente mientras pasa es algo que se puede practicar.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Vanessa contó que antes a ella le costaba mirar a las personas a los ojos, y que se le fue pasando con clases de teatro. Frente a un grupo, recomendó mirar a los ojos y repartir la mirada entre varias personas, sin quedarse en una sola, porque esa persona puede sentir que tienes algo contra ella.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si los nervios son muy fuertes, una salida es mirar al fondo del salón, por encima de las cabezas. Trata de no mirar al suelo.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "imagen",
+          "texto": "",
+          "pie": "Discursos finales de la masterclass de oratoria y tartamudez, el 28 de noviembre de 2026.",
+          "src": "images/recursos/articulos/como-hablar-en-publico-si-tartamudeas-2.jpg"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Lenguaje corporal",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para el resto del cuerpo, Vanessa dio estas recomendaciones.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "lista",
+          "texto": "Párate derecho y con los hombros relajados. Si los nervios te hacen balancearte de un lado a otro, con solo darte cuenta ya es más fácil dejar de hacerlo.\nUsa las manos con las palmas abiertas. Si le das la palabra a alguien, hazlo con la palma y no señalándolo con el dedo.\nEvita estar agarrando cosas en las manos, porque distrae a quien te escucha.\nSi el momento lo permite, camina un poco por el espacio en vez de quedarte fijo en un punto, sin correr de un lado a otro.\nNo le des la espalda al público.\nTrata de mostrar la cara relajada y una sonrisa. Ser amable con el público también ayuda a que tu cuerpo se vaya relajando.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "imagen",
+          "texto": "",
+          "pie": "Otro de los discursos finales de la masterclass.",
+          "src": "images/recursos/articulos/como-hablar-en-publico-si-tartamudeas-3.jpg"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica antes de exponer",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al inicio de la masterclass expliqué que una exposición le da más trabajo al cerebro que una conversación con un amigo o con tu mamá. En la universidad, por ejemplo, muchas veces se expone sobre temas que uno estudió recién unos días antes, así que hay más cosas que recordar. Mientras hablas, tienes que recordar qué vas a decir y decidir cómo decirlo, qué cara poner y cómo pararte. La tartamudez es muy sensible a las emociones, y con los nervios de ese momento es común tartamudear más.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si ya ensayaste en voz alta cómo vas a empezar, en qué orden van tus ideas, dónde vas a mirar y qué vas a hacer con las manos, el cerebro tiene menos cosas que resolver en el momento. Un participante lo dijo en su discurso final: “supe que a pesar de mi tartamudez podría llegar a ser un buen comunicador con mucha práctica”.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para ensayar, Vanessa recomendó practicar frente a un espejo y grabarte, en video o solo la voz. Luego te ves o te escuchas y vas viendo qué te falta, por ejemplo cómo mueves las manos o cómo suena tu voz. A muchas personas les da vergüenza verse en un video. Cuando Vanessa habló de esto, yo agregué que, con el tiempo, grabarte también te acostumbra a verte y escucharte tartamudear.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Practicar con otras personas que tartamudean también ayuda. Una participante lo dijo en su discurso final: “estar en un espacio seguro con gente con la misma característica hace que mis miedos disminuyan y pueda ser más espontánea”.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Orden del trabajo en terapia",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cambiar palabras y repetir la primera frase en la cabeza, como en la escena del inicio, son formas de evitar trabarte, y muchas veces vienen del miedo a tartamudear. Cuando hay miedo, el cuerpo se tensa solo, porque se prepara para escapar de un peligro, y con esa tensión es más probable trabarse con fuerza. En ese momento, aunque te hayan dicho que hables despacio y lo hayas practicado, no te sale. Te frustras y haces más fuerza, o cambias la palabra para que nadie note que te trabaste. Como esquivas ese momento, el miedo no baja. A mí me pasaba al grabar videos. Repetía muchas veces las palabras que empiezan con n, como nosotros, y cuando tenía que grabar me trababa igual, aunque las hubiera repetido mil veces. Y mientras toda tu atención se va en no trabarte, no te queda atención para mirar a la gente ni para usar otros recursos comunicativos.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Por eso en terapia trabajamos en este orden, que es el que expliqué en la masterclass. Primero, entender tu tartamudez, saber [en qué momentos tartamudeas más](/recursos-didacticos/articulos/dias-tartamudeo-mas/) y que es normal que cambie según la situación. Luego, disminuir el miedo con cosas como el [tartamudeo voluntario](/recursos-didacticos/articulos/presentarse-el-reto-de-quienes-tartamudeamos/), que es tartamudear a propósito de vez en cuando. Después vienen las [técnicas para hablar con menos tensión](/recursos-didacticos/articulos/que-tecnica-es-buena-para-la-tartamudez/) y lo que contamos en este artículo.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la masterclass propuse el tartamudeo voluntario desde el inicio, para que todos nos sintiéramos libres de hablar y tartamudear. Una participante terminó así su discurso final: “No dejo que la tartamudez controle lo que digo. Yo decido tartamudear porque es parte de mi historia, pero no define quién soy ni lo que puedo llegar a ser”.",
+          "pie": "",
+          "src": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si quieres trabajar tu forma de hablar en público con uno de nuestros especialistas, [escríbenos por WhatsApp](https://wa.me/51926687682?text=Hola%2C%20le%C3%AD%20en%20la%20web%20el%20art%C3%ADculo%20sobre%20c%C3%B3mo%20hablar%20en%20p%C3%BAblico%20si%20tartamudeas%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n.).",
+          "pie": "",
+          "src": ""
+        }
+      ]
+    },
+    {
       "id": "que-tecnica-es-buena-para-la-tartamudez",
       "title": "¿Qué técnica es buena para la tartamudez?",
       "description": "Hablar lento, hacer pausas, empezar suave. La misma técnica puede ayudarle a una persona y perjudicar a otra, según para qué la use.",
