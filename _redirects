@@ -28,3 +28,9 @@
 # Estas reglas solo atienden a quien tenga guardado el enlace anterior. El editor sigue en /juego/editar/.
 /juego https://hablalibre-juego.pages.dev/ 302
 /juego/ https://hablalibre-juego.pages.dev/ 302
+
+# Enlace corto al WhatsApp de la escuela, para las descripciones de los videos (16/12/2026).
+# El número no se escribe en videos ni descripciones porque puede cambiar: si cambia, se cambia solo aquí
+# y los videos ya publicados siguen funcionando. El mensaje dice YouTube para saber de dónde llega la persona.
+/whatsapp https://wa.me/51926687682?text=Hola%2C%20vi%20un%20video%20en%20YouTube%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n 302
+/whatsapp/ https://wa.me/51926687682?text=Hola%2C%20vi%20un%20video%20en%20YouTube%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n 302
