@@ -34,3 +34,8 @@
 # y los videos ya publicados siguen funcionando. El mensaje dice YouTube para saber de dónde llega la persona.
 /whatsapp https://wa.me/51926687682?text=Hola%2C%20vi%20un%20video%20en%20YouTube%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n 302
 /whatsapp/ https://wa.me/51926687682?text=Hola%2C%20vi%20un%20video%20en%20YouTube%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n 302
+
+# El mismo WhatsApp para los enlaces de Instagram (23/12/2026). El mensaje dice Instagram para saber de dónde llega la persona.
+# Si cambia el número, se cambia aquí y en las dos líneas de arriba.
+/whatsapp/instagram https://wa.me/51926687682?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20en%20Instagram%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n 302
+/whatsapp/instagram/ https://wa.me/51926687682?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20en%20Instagram%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n 302
