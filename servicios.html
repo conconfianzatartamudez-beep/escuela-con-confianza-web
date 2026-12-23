@@ -32,6 +32,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <link rel="stylesheet" href="styles.css?v=20261015c">
   <link rel="stylesheet" href="servicios.css?v=20260525-1155">
+  <style>.services-faq__grupo{font-size:1.1rem;font-weight:700;color:var(--color-dark);margin:0 0 12px}.services-faq__list + .services-faq__grupo{margin-top:32px}.services-faq__answer a{color:var(--color-brand-ink);font-weight:600;text-decoration:underline;text-underline-offset:4px}</style>
 </head>
 <body>
 
@@ -73,7 +74,7 @@
 
     <section class="services-intro section" aria-labelledby="services-process-title">
       <div class="container">
-        <p class="section__label">Cómo empezar</p>
+        <p class="section__label" id="services-process-title">Cómo empezar</p>
         <p class="services-intro__text">En la Escuela Con Confianza puedes iniciar tu proceso de distintas maneras. Las sesiones individuales son nuestro acompañamiento principal, pero también puedes conocer el enfoque de la escuela mediante el curso grabado o participar en talleres grupales sobre temas específicos.</p>
       </div>
     </section>
@@ -87,9 +88,9 @@
           <div class="services-feature__body">
             <span class="services-feature__label">Nuestro servicio principal</span>
             <h2 class="services-feature__title">Sesiones individuales</h2>
-            <p class="services-feature__subtitle">Acompañamiento especializado para trabajar habla, tartamudez y confianza.</p>
+            <p class="services-feature__subtitle">Para niños, adolescentes y adultos, en Lima o por Zoom.</p>
             <p class="services-feature__text">Son sesiones guiadas por un especialista en tartamudez. En ellas trabajamos el proceso de cada persona de manera directa, con el objetivo de aumentar la confianza y disminuir el esfuerzo al hablar.</p>
-            <p class="services-feature__includes-title">Mientras estés llevando sesiones con nosotros tienes acceso a beneficios adicionales:</p>
+            <p class="services-feature__includes-title">Mientras estés llevando sesiones con nosotros, tienes acceso a beneficios adicionales:</p>
             <ul class="services-feature__includes" aria-label="Beneficios adicionales">
               <li><i class="fa-solid fa-users" aria-hidden="true"></i> Actividades grupales mensuales</li>
               <li><i class="fa-solid fa-user-group" aria-hidden="true"></i> Grupo de WhatsApp de la comunidad</li>
@@ -142,15 +143,23 @@
 
     <section class="services-faq section" aria-labelledby="services-faq-title">
       <div class="container">
-        <p class="section__label">Preguntas frecuentes</p>
+        <p class="section__label" id="services-faq-title">Preguntas frecuentes</p>
+        <h3 class="services-faq__grupo">Para empezar</h3>
         <div class="services-faq__list">
           <details class="services-faq__item">
             <summary class="services-faq__question">¿Qué hago si no sé qué servicio elegir?</summary>
             <div class="services-faq__answer">Puedes escribirnos por WhatsApp para contarnos tu caso. Te orientaremos sobre la opción más adecuada para empezar.</div>
           </details>
           <details class="services-faq__item">
-            <summary class="services-faq__question">¿Primero me evalúan?</summary>
-            <div class="services-faq__answer">Sí. En las sesiones individuales realizamos una evaluación inicial para conocer tu caso, identificar tus principales dificultades y definir los primeros objetivos del proceso. También hacemos seguimiento durante las sesiones para ajustar el acompañamiento según tu evolución.<br><br>Si todavía no estás seguro de iniciar con un paquete de sesiones, puedes reservar una primera sesión para conversar con un especialista en tartamudez, revisar tu caso y conocer los próximos pasos.</div>
+            <summary class="services-faq__question">¿Puedo empezar sin tomar sesiones individuales?</summary>
+            <div class="services-faq__answer">Sí. Algunas personas primero conocen nuestro enfoque mediante el curso grabado o participan en talleres grupales. Luego, si desean un acompañamiento más personalizado, pueden iniciar sesiones individuales.</div>
+          </details>
+        </div>
+        <h3 class="services-faq__grupo">Sobre las sesiones individuales</h3>
+        <div class="services-faq__list">
+          <details class="services-faq__item">
+            <summary class="services-faq__question">¿Cómo es la primera sesión?</summary>
+            <div class="services-faq__answer">En la primera sesión conversamos contigo para conocer tu caso, identificar tus principales dificultades y definir los primeros objetivos del proceso. En las siguientes hacemos seguimiento para ajustar el acompañamiento según tu evolución. Si todavía no estás seguro de iniciar con un paquete, puedes reservar solo la primera sesión y conocer ahí los próximos pasos.</div>
           </details>
           <details class="services-faq__item">
             <summary class="services-faq__question">¿Cuántas sesiones individuales necesitaré?</summary>
@@ -158,7 +167,7 @@
           </details>
           <details class="services-faq__item">
             <summary class="services-faq__question">¿Cuáles son los horarios para sesiones individuales?</summary>
-            <div class="services-faq__answer">Las sesiones individuales se realizan de lunes a jueves, entre las 9:00 a.m. y las 7:00 p.m., según disponibilidad.<br><br>Los horarios se coordinan con anticipación antes de realizar el pago correspondiente.</div>
+            <div class="services-faq__answer">Las sesiones individuales se realizan de lunes a jueves, entre las 9:00 a. m. y las 7:00 p. m., según disponibilidad.<br><br>Los horarios se coordinan con anticipación antes de realizar el pago correspondiente.</div>
           </details>
           <details class="services-faq__item">
             <summary class="services-faq__question">¿En cuánto tiempo podré ver resultados?</summary>
@@ -168,21 +177,23 @@
             <summary class="services-faq__question">¿Me aseguran tener resultados?</summary>
             <div class="services-faq__answer">No prometemos eliminar la tartamudez ni asegurar que una persona deje de tartamudear. Nuestro trabajo se centra en ayudarte a comprender tu tartamudez, manejar mejor la tensión física al hablar y disminuir el impacto emocional que puede generar, como miedo, vergüenza, frustración o evitación.<br><br>Sí nos comprometemos a enseñarte estrategias actualizadas y acompañarte en la práctica para que puedas comunicarte con más confianza y menos esfuerzo. Los avances dependen también de la participación de cada persona y de la práctica entre sesiones.</div>
           </details>
+        </div>
+        <h3 class="services-faq__grupo">Sobre la escuela</h3>
+        <div class="services-faq__list">
           <details class="services-faq__item">
             <summary class="services-faq__question">¿La escuela busca eliminar la tartamudez?</summary>
             <div class="services-faq__answer">No. Nuestro objetivo no es presentar la tartamudez como algo que debe eliminarse. Acompañamos a las personas a comprenderla mejor, manejar el miedo al hablar, reducir el esfuerzo al hablar y desarrollar una relación más segura con su comunicación.</div>
           </details>
           <details class="services-faq__item">
-            <summary class="services-faq__question">¿Qué profesión tienen los especialistas?</summary>
-            <div class="services-faq__answer">Los especialistas fundadores de Escuela Con Confianza son personas con tartamudez y cuentan con formación específica en el abordaje de la tartamudez.<br><br>Adriano Vega es Lic. T.M. Terapeuta de Lenguaje. Bruno Villegas es educador y psicólogo en formación. Ambos han recibido formación en tartamudez mediante diplomados, cursos especializados y experiencia directa acompañando procesos de personas con tartamudez.<br><br>El resto del equipo recibe formación interna en tartamudez dentro de Escuela Con Confianza, bajo el enfoque desarrollado por los fundadores.</div>
+            <summary class="services-faq__question">¿Qué formación tienen los especialistas?</summary>
+            <div class="services-faq__answer">Adriano Vega y Bruno Villegas, los fundadores de la Escuela Con Confianza, son personas con tartamudez. Se formaron en el abordaje de la tartamudez con diplomados y cursos especializados, y tienen experiencia directa acompañando a personas con tartamudez. En <a href="/quienes-somos">Quiénes somos</a> puedes ver los estudios de cada uno. El resto del equipo recibe formación interna en tartamudez dentro de la escuela, bajo el enfoque desarrollado por los fundadores.</div>
           </details>
-          <details class="services-faq__item">
-            <summary class="services-faq__question">¿Puedo empezar sin tomar sesiones individuales?</summary>
-            <div class="services-faq__answer">Sí. Algunas personas primero conocen nuestro enfoque mediante el curso grabado o participan en talleres grupales. Luego, si desean un acompañamiento más personalizado, pueden iniciar sesiones individuales.</div>
-          </details>
+        </div>
+        <h3 class="services-faq__grupo">Sobre el curso, las guías y los talleres</h3>
+        <div class="services-faq__list">
           <details class="services-faq__item">
             <summary class="services-faq__question">¿El curso grabado reemplaza a las sesiones individuales?</summary>
-            <div class="services-faq__answer">No. El curso grabado permite conocer conceptos importantes sobre tartamudez y estrategias del enfoque de la escuela, pero no reemplaza una evaluación ni un acompañamiento personalizado adaptado a cada caso.</div>
+            <div class="services-faq__answer">No. El curso grabado permite conocer conceptos importantes sobre tartamudez y estrategias del enfoque de la escuela, pero no reemplaza un acompañamiento personalizado adaptado a cada caso.</div>
           </details>
           <details class="services-faq__item">
             <summary class="services-faq__question">¿Qué son las guías de lectura de Escuela Con Confianza?</summary>
