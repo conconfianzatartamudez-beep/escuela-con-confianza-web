@@ -108,13 +108,13 @@
 @media (max-width:640px){.eventos-flotante{left:12px;right:84px;bottom:14px;width:auto;max-width:none}.eventos-flotante__item{padding:10px 12px;gap:10px}.eventos-flotante__item img{width:56px;height:56px}.eventos-flotante__titulo{font-size:.93rem}}
 @media (prefers-reduced-motion:reduce){.eventos-flotante{transition:none}}
 .greview__more{color:var(--color-brand-ink)}
-.lecturas-inicio{padding-top:0}
-.lecturas-inicio__grupos{display:grid;gap:32px}
-.lecturas-inicio h3{font-size:1.1rem;font-weight:700;color:var(--color-dark);margin-bottom:6px}
-.lecturas-inicio ul{list-style:none;margin:0;padding:0}
-.lecturas-inicio li{border-bottom:1px solid var(--color-border)}
-.lecturas-inicio li a{display:block;padding:14px 0;color:var(--color-brand-ink);font-weight:600;line-height:1.4}
-.lecturas-inicio li a:hover,.faq-inicio p a{text-decoration:underline;text-underline-offset:4px}
+.lecturas-inicio__grupos{display:grid;gap:28px;margin:8px 0 12px}
+.guides--lecturas .guides__text-col{width:100%;max-width:560px}.guides--lecturas .section__title{margin-bottom:0}
+.lecturas-inicio__grupos h3{font-size:1.1rem;font-weight:700;color:var(--color-dark);margin-bottom:6px}
+.lecturas-inicio__grupos ul{list-style:none;margin:0;padding:0}
+.lecturas-inicio__grupos li{border-bottom:1px solid var(--color-border)}
+.lecturas-inicio__grupos li a{display:block;padding:14px 0;color:var(--color-brand-ink);font-weight:600;line-height:1.4}
+.lecturas-inicio__grupos li a:hover,.faq-inicio p a{text-decoration:underline;text-underline-offset:4px}
 .faq-inicio h3{font-size:1.1rem;font-weight:700;color:var(--color-dark);margin-bottom:12px}
 .faq-inicio__lista + h3{margin-top:32px}
 .faq-inicio__lista{display:grid;gap:10px;max-width:920px}
@@ -126,8 +126,8 @@
 .faq-inicio p{padding:0 0 20px;line-height:1.7}
 .hero__subtitle{text-wrap:pretty}
 .faq-inicio p a{color:var(--color-brand-ink);font-weight:600}
-.lecturas-inicio a:focus-visible,.faq-inicio summary:focus-visible,.faq-inicio a:focus-visible{outline:3px solid var(--color-brand-ink);outline-offset:3px}
-@media (min-width:768px){.lecturas-inicio__grupos{grid-template-columns:1fr 1fr;gap:56px}}
+.lecturas-inicio__grupos a:focus-visible,.faq-inicio summary:focus-visible,.faq-inicio a:focus-visible{outline:3px solid var(--color-brand-ink);outline-offset:3px}
+@media (min-width:768px){.guides--lecturas .guides__inner{gap:56px}.guides--lecturas .guides__text-col .btn{align-self:flex-start}}
 </style>
 </head>
 <body>
@@ -246,40 +246,33 @@
     </section>
 
     <!-- ========== GUÍAS ========== -->
-    <section class="guides section" aria-labelledby="guides-title">
+    <section class="guides guides--lecturas section" aria-labelledby="guides-title">
       <div class="container guides__inner">
         <div class="guides__text-col">
           <h2 class="section__title" id="guides-title">Recursos para entender la tartamudez</h2>
           <p class="guides__desc">Encuentra videos, guías y lecturas para comprender mejor el habla, el miedo y la confianza al comunicarte.</p>
+          <div class="lecturas-inicio__grupos">
+            <div>
+              <h3>Lecturas para familias</h3>
+              <ul>
+                <li><a href="/recursos-didacticos/articulos/mi-hijo-empezo-a-tartamudear-hay-que-esperar/">Mi hijo empezó a tartamudear, ¿hay que esperar?</a></li>
+                <li><a href="/recursos-didacticos/articulos/como-ayudar-a-un-nino-con-tartamudez/">Cómo ayudar a un niño con tartamudez sin riesgo</a></li>
+                <li><a href="/recursos-didacticos/articulos/como-responder-ante-las-burlas/">Cómo responder ante las burlas</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Lecturas para adolescentes y adultos</h3>
+              <ul>
+                <li><a href="/recursos-didacticos/articulos/como-hablar-en-publico-si-tartamudeas/">Cómo hablar en público si tartamudeas</a></li>
+                <li><a href="/recursos-didacticos/articulos/que-tecnica-es-buena-para-la-tartamudez/">¿Qué técnica es buena para la tartamudez?</a></li>
+                <li><a href="/recursos-didacticos/articulos/dias-tartamudeo-mas/">¿Por qué hay días en los que tartamudeo más que otros?</a></li>
+              </ul>
+            </div>
+          </div>
           <a href="/recursos-didacticos" class="btn btn--primary" aria-label="Ver recursos sobre tartamudez">Ver recursos</a>
         </div>
         <div class="guides__img-col">
           <img loading="lazy" decoding="async" src="images/guia-destacada.png?v=20260804" alt="Guía de estudio para el manejo de la tartamudez" class="guides__img" />
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== LECTURAS ========== -->
-    <section class="lecturas-inicio section" aria-labelledby="lecturas-title">
-      <div class="container">
-        <h2 class="section__title" id="lecturas-title">Lecturas sobre tartamudez</h2>
-        <div class="lecturas-inicio__grupos">
-          <div>
-            <h3>Para familias</h3>
-            <ul>
-              <li><a href="/recursos-didacticos/articulos/mi-hijo-empezo-a-tartamudear-hay-que-esperar/">Mi hijo empezó a tartamudear, ¿hay que esperar?</a></li>
-              <li><a href="/recursos-didacticos/articulos/como-ayudar-a-un-nino-con-tartamudez/">Cómo ayudar a un niño con tartamudez sin riesgo</a></li>
-              <li><a href="/recursos-didacticos/articulos/como-responder-ante-las-burlas/">Cómo responder ante las burlas</a></li>
-            </ul>
-          </div>
-          <div>
-            <h3>Para adolescentes y adultos</h3>
-            <ul>
-              <li><a href="/recursos-didacticos/articulos/como-hablar-en-publico-si-tartamudeas/">Cómo hablar en público si tartamudeas</a></li>
-              <li><a href="/recursos-didacticos/articulos/que-tecnica-es-buena-para-la-tartamudez/">¿Qué técnica es buena para la tartamudez?</a></li>
-              <li><a href="/recursos-didacticos/articulos/dias-tartamudeo-mas/">¿Por qué hay días en los que tartamudeo más que otros?</a></li>
-            </ul>
-          </div>
         </div>
       </div>
     </section>
