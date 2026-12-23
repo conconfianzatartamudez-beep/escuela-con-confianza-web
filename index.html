@@ -27,7 +27,10 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png?v=20260915" />
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=20260915" />
   <link rel="manifest" href="/site.webmanifest?v=20260804" />
-  <link rel="preload" as="image" href="images/hero-inicio.jpg?v=20260706" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/webp" href="images/hero-inicio-1280.webp" imagesrcset="images/hero-inicio-800.webp 800w, images/hero-inicio-1280.webp 1280w, images/hero-inicio-1920.webp 1920w" imagesizes="100vw" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700;800&display=swap" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -104,6 +107,25 @@
 .eventos-flotante__todos:hover{background:#f3fafa}
 @media (max-width:640px){.eventos-flotante{left:12px;right:84px;bottom:14px;width:auto;max-width:none}.eventos-flotante__item{padding:10px 12px;gap:10px}.eventos-flotante__item img{width:56px;height:56px}.eventos-flotante__titulo{font-size:.93rem}}
 @media (prefers-reduced-motion:reduce){.eventos-flotante{transition:none}}
+.greview__more{color:var(--color-brand-ink)}
+.lecturas-inicio{padding-top:0}
+.lecturas-inicio__grupos{display:grid;gap:32px}
+.lecturas-inicio h3{font-size:1.1rem;font-weight:700;color:var(--color-dark);margin-bottom:6px}
+.lecturas-inicio ul{list-style:none;margin:0;padding:0}
+.lecturas-inicio li{border-bottom:1px solid var(--color-border)}
+.lecturas-inicio li a{display:block;padding:14px 0;color:var(--color-brand-ink);font-weight:600;line-height:1.4}
+.lecturas-inicio li a:hover,.faq-inicio p a{text-decoration:underline;text-underline-offset:4px}
+.faq-inicio__lista{display:grid;gap:10px;max-width:920px}
+.faq-inicio details{padding:0 18px;background:#fff;border:1px solid var(--color-border);border-radius:8px}
+.faq-inicio summary{display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-size:1.05rem;font-weight:700;line-height:1.4;color:var(--color-dark);cursor:pointer;list-style:none}
+.faq-inicio summary::-webkit-details-marker{display:none}
+.faq-inicio summary::after{content:"+";color:var(--color-brand-ink);font-size:1.35rem;line-height:1}
+.faq-inicio details[open] summary::after{content:"\2212"}
+.faq-inicio p{padding:0 0 20px;line-height:1.7}
+.hero__subtitle{text-wrap:pretty}
+.faq-inicio p a{color:var(--color-brand-ink);font-weight:600}
+.lecturas-inicio a:focus-visible,.faq-inicio summary:focus-visible,.faq-inicio a:focus-visible{outline:3px solid var(--color-brand-ink);outline-offset:3px}
+@media (min-width:768px){.lecturas-inicio__grupos{grid-template-columns:1fr 1fr;gap:56px}}
 </style>
 </head>
 <body>
@@ -140,7 +162,7 @@
     <!-- ========== HERO ========== -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero__bg">
-        <img fetchpriority="high" src="images/hero-inicio.jpg?v=20260706" alt="Persona hablando con confianza" class="hero__img" />
+        <img fetchpriority="high" src="images/hero-inicio-1280.webp" srcset="images/hero-inicio-800.webp 800w, images/hero-inicio-1280.webp 1280w, images/hero-inicio-1920.webp 1920w" sizes="100vw" width="1920" height="1282" alt="Participantes y equipo de Escuela Con Confianza reunidos en un taller" class="hero__img" />
         <div class="hero__overlay"></div>
       </div>
       <div class="container hero__content">
@@ -149,7 +171,7 @@
           <span>Especialistas en <span class="hero__title-accent">tartamudez</span></span> <span>que también tartamudeamos.</span>
         </h1>
         <p class="hero__subtitle">
-          Acompañamiento especializado para hablar con mayor confianza y menos esfuerzo.
+          Acompañamos a niños, adolescentes y adultos con tartamudez para que hablen con más confianza y menos esfuerzo. Sesiones en Lima y por Zoom.
         </p>
       </div>
     </section>
@@ -168,34 +190,34 @@
 
           <article class="service-card">
             <div class="service-card__img-wrap">
-              <img loading="lazy" decoding="async" src="images/servicio-mentorias.jpg?v=20260804" alt="Sesión individual de acompañamiento" class="service-card__img" />
+              <img loading="lazy" decoding="async" src="images/servicio-mentorias-840.webp" srcset="images/servicio-mentorias-480.webp 480w, images/servicio-mentorias-840.webp 840w" sizes="(min-width: 1024px) 360px, 92vw" alt="Sesión individual con un especialista en tartamudez" class="service-card__img" />
             </div>
             <div class="service-card__body">
               <h3 class="service-card__title">Sesiones individuales</h3>
-              <p class="service-card__text">Sesiones individuales para hablar con menos esfuerzo y disminuir el miedo y la vergüenza.</p>
-              <a href="servicios/sesiones-individuales/" class="btn btn--outline" aria-label="Ver sesiones individuales">Más información</a>
+              <p class="service-card__text">Para niños, adolescentes y adultos que buscan hablar con menos esfuerzo y disminuir el miedo y la vergüenza.</p>
+              <a href="servicios/sesiones-individuales/" class="btn btn--outline">Ver sesiones individuales</a>
             </div>
           </article>
 
           <article class="service-card">
             <div class="service-card__img-wrap">
-              <img loading="lazy" decoding="async" src="images/servicio-talleres.jpg?v=20260804" alt="Taller grupal de tartamudez" class="service-card__img" />
+              <img loading="lazy" decoding="async" src="images/servicio-talleres-840.webp" srcset="images/servicio-talleres-480.webp 480w, images/servicio-talleres-840.webp 840w" sizes="(min-width: 1024px) 360px, 92vw" alt="Taller grupal de tartamudez" class="service-card__img" />
             </div>
             <div class="service-card__body">
               <h3 class="service-card__title">Talleres grupales</h3>
               <p class="service-card__text">Espacios grupales para practicar comunicación y confianza.</p>
-              <a href="servicios/talleres/" class="btn btn--outline" aria-label="Ver talleres grupales">Más información</a>
+              <a href="servicios/talleres/" class="btn btn--outline">Ver talleres grupales</a>
             </div>
           </article>
 
           <article class="service-card">
             <div class="service-card__img-wrap">
-              <img loading="lazy" decoding="async" src="images/foto-curso-grabado.jpg?v=20260804" alt="Persona siguiendo el curso grabado sobre tartamudez" class="service-card__img" />
+              <img loading="lazy" decoding="async" src="images/foto-curso-grabado-840.webp" srcset="images/foto-curso-grabado-480.webp 480w, images/foto-curso-grabado-840.webp 840w" sizes="(min-width: 1024px) 360px, 92vw" alt="Persona siguiendo el curso grabado sobre tartamudez" class="service-card__img" />
             </div>
             <div class="service-card__body">
               <h3 class="service-card__title">Curso grabado</h3>
               <p class="service-card__text">Clases grabadas para comprender la tartamudez a tu ritmo.</p>
-              <a href="servicios/curso-grabado/" class="btn btn--outline" aria-label="Ver curso grabado">Más información</a>
+              <a href="servicios/curso-grabado/" class="btn btn--outline">Ver curso grabado</a>
             </div>
           </article>
         </div>
@@ -206,11 +228,11 @@
     <section class="about-preview section section--alt" aria-labelledby="about-preview-title">
       <div class="container about-preview__inner">
         <div class="about-preview__img-col">
-          <img loading="lazy" decoding="async" src="images/foto-grupal.jpg?v=20260706" alt="Adriano y Bruno, cofundadores de Escuela Con Confianza" class="about-preview__img" />
+          <img loading="lazy" decoding="async" src="images/foto-grupal-1100.webp" srcset="images/foto-grupal-640.webp 640w, images/foto-grupal-1100.webp 1100w" sizes="(min-width: 1024px) 500px, 92vw" alt="Participantes de Escuela Con Confianza en un encuentro grupal" class="about-preview__img" />
         </div>
         <div class="about-preview__text-col">
           <p class="section__label">¿Quiénes somos?</p>
-          <p class="about-preview__text">Especialistas en tartamudez que también tartamudean. Acompañamos procesos de habla, confianza y comunicación. La terapia de lenguaje está a cargo del Lic. Adriano Vega, tecnólogo médico (CTMP 21451) y director clínico de la escuela.</p>
+          <p class="about-preview__text">Especialistas en tartamudez que también tartamudean. Acompañamos procesos de habla, confianza y comunicación. La terapia de lenguaje está a cargo del Lic. Adriano Vega, tecnólogo médico (CTMP 21451) y director clínico de la escuela. Atendemos de forma presencial en San Isidro, Lima, y por Zoom a personas de cualquier país.</p>
           <ul class="about-preview__tags" aria-label="Lo que nos define">
             <li class="tag">Entendemos la tartamudez.</li>
             <li class="tag">Hemos pasado lo mismo que tú.</li>
@@ -231,6 +253,31 @@
         </div>
         <div class="guides__img-col">
           <img loading="lazy" decoding="async" src="images/guia-destacada.png?v=20260804" alt="Guía de estudio para el manejo de la tartamudez" class="guides__img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LECTURAS ========== -->
+    <section class="lecturas-inicio section" aria-labelledby="lecturas-title">
+      <div class="container">
+        <h2 class="section__title" id="lecturas-title">Lecturas sobre tartamudez</h2>
+        <div class="lecturas-inicio__grupos">
+          <div>
+            <h3>Para familias</h3>
+            <ul>
+              <li><a href="/recursos-didacticos/articulos/mi-hijo-empezo-a-tartamudear-hay-que-esperar/">Mi hijo empezó a tartamudear, ¿hay que esperar?</a></li>
+              <li><a href="/recursos-didacticos/articulos/como-ayudar-a-un-nino-con-tartamudez/">Cómo ayudar a un niño con tartamudez sin riesgo</a></li>
+              <li><a href="/recursos-didacticos/articulos/como-responder-ante-las-burlas/">Cómo responder ante las burlas</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Para adolescentes y adultos</h3>
+            <ul>
+              <li><a href="/recursos-didacticos/articulos/como-hablar-en-publico-si-tartamudeas/">Cómo hablar en público si tartamudeas</a></li>
+              <li><a href="/recursos-didacticos/articulos/que-tecnica-es-buena-para-la-tartamudez/">¿Qué técnica es buena para la tartamudez?</a></li>
+              <li><a href="/recursos-didacticos/articulos/dias-tartamudeo-mas/">¿Por qué hay días en los que tartamudeo más que otros?</a></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -256,7 +303,7 @@
      data-video-id="CipshmXVVZg"
      aria-label="Ver testimonio en video">
 
-    <img src="images/testimonio-video.jpg?v=20260706"
+    <img loading="lazy" decoding="async" src="images/testimonio-video-1200.webp" srcset="images/testimonio-video-640.webp 640w, images/testimonio-video-1200.webp 1200w" sizes="(min-width: 1024px) 580px, 92vw" width="1600" height="900"
          alt="Miniatura de video con el testimonio de una persona con tartamudez"
          class="testimonials__video-thumb">
 
@@ -275,6 +322,21 @@
     <!-- RESENAS-GOOGLE:inicio -->
 <section class="greviews section greviews--rejilla" aria-labelledby="google-reviews-title" data-greviews data-greviews-max="3"><div class="container"><div class="greviews__top"><div class="greviews__intro"><p class="section__label">Reseñas</p><h2 class="section__title" id="google-reviews-title">Testimonios en Google</h2><p class="greviews__lead">Opiniones de las personas que atendemos.</p></div><div class="greviews__score"><p class="greviews__score-number" data-greviews-score>4,9</p><p class="greviews__score-stars" role="img" aria-label="4,9 de 5 estrellas" data-greviews-score-stars><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></p><p class="greviews__score-count"><svg class="greviews__g" viewBox="0 0 48 48" width="20" height="20" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.28-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span data-greviews-count>18 opiniones en Google</span></p></div></div><div class="greviews__rail" data-greviews-rail><button type="button" class="greviews__arrow greviews__arrow--prev" data-greviews-prev aria-label="Ver opiniones anteriores" hidden><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button><div class="greviews__grid" data-greviews-grid><article class="greview"><div class="greview__head"><span class="greview__avatar" aria-hidden="true">S</span><div class="greview__who"><h3 class="greview__name">Samuel Elí Huamanñahui Lorenzo</h3><p class="greview__date">agosto de 2026</p></div><svg class="greviews__g" viewBox="0 0 48 48" width="20" height="20" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.28-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg></div><p class="greview__stars" role="img" aria-label="5 de 5 estrellas"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></p><blockquote class="greview__text"><p>A nivel mundial es muy competitivo. Gracias a Dios que está en Perú. Además, tiene un trato muy amable con sus clientes. Es el mejor especialista que conozco, especialmente Bruno Villegas. El abordaje de la tartamudez acá es clara y prácticable, ideal para todos los tartamudos.</p></blockquote><a class="greview__more" href="https://www.google.com/maps/reviews/@-12.0958668,-77.0284821,17z/data=!3m1!4b1!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25rNVNVVnZVVVJHV1dneVFtcHJhblE1WldSb04yYxAB!2m1!1s0x0:0xda3ffd0a746bd117" target="_blank" rel="noopener nofollow" aria-label="Leer la opinión completa de Samuel Elí Huamanñahui Lorenzo en Google">Leer la opinión completa en Google</a></article><article class="greview"><div class="greview__head"><span class="greview__avatar" aria-hidden="true">H</span><div class="greview__who"><h3 class="greview__name">Holly</h3><p class="greview__date">julio de 2026</p></div><svg class="greviews__g" viewBox="0 0 48 48" width="20" height="20" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.28-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg></div><p class="greview__stars" role="img" aria-label="5 de 5 estrellas"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></p><blockquote class="greview__text"><p>Mi experiencia es bueno, el especialista da un buen trato, es amable, tiene paciencia, sabe como debe tratar al paciente. Tienen un bonito ambiente, en la entrada tienen para que te sirvas un café, agua o chocolate. Lo recomiendo totalmente.</p></blockquote><a class="greview__more" href="https://www.google.com/maps/reviews/@-12.0958668,-77.0284821,17z/data=!3m1!4b1!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25sQlp6bFFNM1ZCV0ZoUU5YZ3djbTh5UzJ4TFoxRRAB!2m1!1s0x0:0xda3ffd0a746bd117" target="_blank" rel="noopener nofollow" aria-label="Ver la opinión de Holly en Google">Ver esta opinión en Google</a></article><article class="greview"><div class="greview__head"><span class="greview__avatar" aria-hidden="true">J</span><div class="greview__who"><h3 class="greview__name">Jean Pierre de la Cruz</h3><p class="greview__date">julio de 2026</p></div><svg class="greviews__g" viewBox="0 0 48 48" width="20" height="20" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.28-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg></div><p class="greview__stars" role="img" aria-label="5 de 5 estrellas"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></p><blockquote class="greview__text"><p>Llevaba un tiempo viendo dónde abordar mi tartamudez, hasta que encontré este lugar, donde no solo se aborda la fluidez del habla, sino la autoaceptación para con ella sobrellevar de mejor forma este tema.</p></blockquote><a class="greview__more" href="https://www.google.com/maps/reviews/@-12.0958668,-77.0284821,17z/data=!3m1!4b1!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2trNVpqQk9kbHB1YkdKTFJVeEZXREZ2WkdGdmJuYxAB!2m1!1s0x0:0xda3ffd0a746bd117" target="_blank" rel="noopener nofollow" aria-label="Leer la opinión completa de Jean Pierre de la Cruz en Google">Leer la opinión completa en Google</a></article></div><button type="button" class="greviews__arrow greviews__arrow--next" data-greviews-next aria-label="Ver más opiniones" hidden><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div><div class="greviews__actions"><a class="btn btn--outline" href="https://www.google.com/maps/place/Escuela+Con+Confianza/@-12.0958668,-77.0284821,17z/data=!4m8!3m7!1s0x9105c8eb76d73cc5:0xda3ffd0a746bd117!8m2!3d-12.0958668!4d-77.0284821!9m1!1b1!16s%2Fg%2F11jzsd95sf" target="_blank" rel="noopener nofollow" data-greviews-link-all>Ver las 18 opiniones en Google</a><a class="btn btn--primary" href="https://search.google.com/local/writereview?placeid=ChIJxTzXduvIBZERF9FrdAr9P9o" target="_blank" rel="noopener nofollow" data-greviews-link-write>Escribir una opinión</a></div></div></section>
 <!-- RESENAS-GOOGLE:fin -->
+
+    <!-- ========== PREGUNTAS FRECUENTES ========== -->
+    <section class="faq-inicio section" aria-labelledby="faq-inicio-title">
+      <div class="container">
+        <h2 class="section__title" id="faq-inicio-title">Preguntas frecuentes sobre la tartamudez</h2>
+        <div class="faq-inicio__lista">
+          <details><summary>¿La tartamudez tiene cura?</summary><p>Hoy no se conoce una cura para la tartamudez. Muchos niños dejan de tartamudear durante la niñez, con terapia o sin ella, pero no se puede saber de antemano en qué niños va a pasar. Las técnicas ayudan a hablar con menos esfuerzo mientras se usan, aunque por sí solas no quitan la tartamudez. Por eso en las sesiones se trabaja tanto el manejo del habla como el temor a tartamudear. Puedes leer más en <a href="/recursos-didacticos/articulos/tecnicas-para-dejar-de-tartamudear/">¿Se puede dejar de tartamudear practicando técnicas?</a></p></details>
+          <details><summary>¿Qué especialista trata la tartamudez?</summary><p>La atiende un terapeuta de lenguaje, de preferencia con formación específica en tartamudez. En otros países a esta profesión se le llama fonoaudiología o logopedia. En la Escuela Con Confianza la terapia de lenguaje está a cargo del Lic. Adriano Vega (CTMP 21451). También puedes llevar sesiones con Bruno Villegas, educador y especialista en tartamudez. Los dos son personas con tartamudez. Conoce su formación en <a href="/quienes-somos">Quiénes somos</a>.</p></details>
+          <details><summary>Mi hijo empezó a tartamudear, ¿es normal o debo buscar ayuda?</summary><p>Es frecuente que la tartamudez aparezca en los primeros años y muchos niños dejan de tartamudear durante la niñez, pero nadie puede saber hoy si será el caso de tu hijo. Por eso no conviene esperar. Se le acompaña desde temprano para que no sienta vergüenza o miedo por su forma de hablar y para que no se acostumbre a hacer fuerza cuando una palabra se le atasca. Lo explicamos en <a href="/recursos-didacticos/articulos/mi-hijo-empezo-a-tartamudear-hay-que-esperar/">esta lectura para familias</a>.</p></details>
+          <details><summary>¿La tartamudez es hereditaria?</summary><p>La causa exacta de la tartamudez no se conoce. Se sabe que hay un impacto en el procesamiento neurológico del habla y hay indicios de que puede haber una base genética, pero hasta hoy no se ha determinado nada exacto. Tampoco tiene que ver con la forma en que se crió al niño, así que nadie en la familia tiene la culpa. Puedes leer más en <a href="/recursos-didacticos/articulos/es-mi-culpa-que-mi-hijo-tartamudee/">¿Es mi culpa que mi hijo tartamudee?</a></p></details>
+          <details><summary>¿Desde qué edad atienden?</summary><p>Hemos acompañado a niños desde los dos años y medio, y también atendemos a adolescentes y adultos. Con los niños más pequeños buena parte del trabajo se hace con la familia, que aprende cómo reaccionar cuando el niño tartamudea. En <a href="/servicios/sesiones-individuales/">Sesiones individuales</a> puedes ver cómo se trabaja en cada edad.</p></details>
+          <details><summary>¿Las sesiones son presenciales o virtuales?</summary><p>Puedes elegir cualquiera de las dos. Las virtuales se hacen por Zoom, así que puedes llevarlas desde cualquier ciudad del Perú o desde otro país. Las presenciales se hacen en Lima, en San Isidro o en San Martín de Porres según la disponibilidad.</p></details>
+        </div>
+      </div>
+    </section>
 
   </main>
 

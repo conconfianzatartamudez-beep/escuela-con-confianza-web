@@ -629,3 +629,40 @@
     height: 76px;
   }
 }
+
+/* Trabajo según la edad (23/12/2026) */
+.mentorias-edades__fila {
+  display: grid;
+  gap: 8px;
+  padding: 24px 0;
+  border-top: 1px solid var(--color-border);
+}
+.mentorias-edades__fila h3 {
+  color: var(--color-dark);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.mentorias-edades__fila p {
+  max-width: 68ch;
+}
+.mentorias-edades__fila a,
+.mentorias-faq p a {
+  color: var(--color-brand-ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.mentorias-edades__fila a {
+  display: inline-block;
+  padding: 10px 0;
+}
+@media (min-width: 768px) {
+  .mentorias-edades__fila {
+    grid-template-columns: 240px 1fr;
+    gap: 32px;
+  }
+}
+#inversion-title {
+  scroll-margin-top: 110px;
+}
